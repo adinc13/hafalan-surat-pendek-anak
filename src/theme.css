@@ -1,3 +1,10 @@
+/* Official Kemenag Quran font (LPMQ), from quran.kemenag.go.id — renders Mushaf Standar Indonesia marks. */
+@font-face {
+  font-family: 'LPMQ Isep Misbah';
+  src: url('/fonts/LPMQ-IsepMisbah.woff2') format('woff2');
+  font-display: swap;
+}
+
 :root {
   --tinta: #2E3A59;
   --rumput: #7DD87A;
@@ -5,7 +12,7 @@
   --ungu: #8B6CF6;
   --redup: #C9D3E3;
   --fun: 'Fredoka', system-ui, sans-serif;
-  --arab: 'Amiri Quran', 'Scheherazade New', serif;
+  --arab: 'LPMQ Isep Misbah', 'Amiri Quran', serif;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
