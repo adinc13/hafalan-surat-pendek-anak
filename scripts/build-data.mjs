@@ -9,7 +9,6 @@ import { SURAHS } from './surahs.mjs'
 const [folder, ...only] = process.argv.slice(2)
 if (!folder) throw new Error('usage: node scripts/build-data.mjs <mp3 folder> [surah numbers...]')
 const OUT = 'src/data/surahs.json'
-const TAAWUDZ = 'أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيْطَٰنِ ٱلرَّجِيمِ'
 
 const letters = (t) =>
   t.normalize('NFKD')
@@ -65,9 +64,16 @@ for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x
   const problems = []
   if (text.length !== s.ayat) problems.push(`teks ${text.length} ayat, seharusnya ${s.ayat}`)
   if (bad.length) problems.push(`teks beda antar sumber di ayat ${bad.join(', ')}`)
-  if (times.length !== s.ayat + 1) problems.push(`audio terbagi ${times.length} bagian, seharusnya ${s.ayat + 1} (pembuka + ${s.ayat} ayat)`)
-  const r = times.length === s.ayat + 1 && s.ayat >= 3
-    ? pearson(times.slice(1).map((t) => t.end - t.start), text.map((t) => letters(t).length))
+  // Map of audio parts (1-based): default = part 1 is the opening, then one part per ayah.
+  // A surah can override it in surah-list.json, e.g. Al-Fatihah: no opening, ayah 7 = parts 7+8.
+  const map = s.map ?? { opening: [1], ayat: Array.from({ length: s.ayat }, (_, i) => [i + 2]) }
+  const used = [...(map.opening ?? []), ...map.ayat.flat()]
+  if (map.ayat.length !== s.ayat) problems.push(`peta punya ${map.ayat.length} ayat, seharusnya ${s.ayat}`)
+  if (used.length !== times.length || used.some((p, i) => p !== i + 1))
+    problems.push(`audio terbagi ${times.length} bagian, peta memakai ${used.length}`)
+  const join = (ps) => ({ start: times[ps[0] - 1].start, end: times[ps[ps.length - 1] - 1].end })
+  const r = problems.length === 0 && s.ayat >= 3
+    ? pearson(map.ayat.map((ps) => join(ps).end - join(ps).start), text.map((t) => letters(t).length))
     : null
   if (r !== null && r < 0.6) problems.push(`panjang audio tidak sejalan dengan panjang ayat (r=${r.toFixed(2)})`)
   console.log(`${s.latin}: ${times.length} bagian, r=${r?.toFixed(2) ?? '-'} ${problems.length ? '❌ ' + problems.join('; ') : '✅'}`)
@@ -75,8 +81,8 @@ for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x
   copyFileSync(src, `public/audio/${id}.mp3`)
   const entry = {
     id, number: s.number, latin: s.latin, level: s.level, audio: `audio/${id}.mp3`,
-    opening: { label: s.number === 1 ? "Ta'awudz" : 'Basmalah', text: s.number === 1 ? TAAWUDZ : (await fetchText(1)).text[0], ...times[0] },
-    ayat: text.map((t, i) => ({ n: i + 1, text: t, ...times[i + 1] })),
+    opening: map.opening ? { label: 'Basmalah', text: (await fetchText(1)).text[0], ...join(map.opening) } : null,
+    ayat: text.map((t, i) => ({ n: i + 1, text: t, ...join(map.ayat[i]) })),
   }
   const at = result.findIndex((x) => x.number === s.number)
   if (at >= 0) result[at] = entry; else result.push(entry)

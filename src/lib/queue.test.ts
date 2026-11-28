@@ -5,35 +5,43 @@ import { ayatAt, buildQueue, type Surah } from './queue'
 const fatihah = surahs[0] as Surah
 
 describe('buildQueue', () => {
-  it('plays the whole surah, opening included, as one part', () => {
+  it('plays the whole surah as one part', () => {
     expect(buildQueue(fatihah, { kind: 'full' }, 1)).toEqual([{ start: 4.4, end: 67.94, label: 'Semua' }])
+  })
+  it('has no opening for Al-Fatihah (the basmalah is ayah 1) and joins the two halves of ayah 7', () => {
+    expect(fatihah.opening).toBeNull()
+    expect(fatihah.ayat[0]).toMatchObject({ n: 1, start: 4.4, end: 10.41 })
+    expect(fatihah.ayat[6]).toMatchObject({ n: 7, start: 49.48, end: 67.94 })
   })
   it('plays one ayah N times', () => {
     const q = buildQueue(fatihah, { kind: 'ayat', n: 3 }, 3)
     expect(q).toHaveLength(3)
-    expect(q[0]).toEqual({ start: 27.13, end: 32.27, label: 'Ayat 3' })
+    expect(q[0]).toEqual({ start: 20.3, end: 25.41, label: 'Ayat 3' })
   })
   it('builds up 1, 1–2, 1–3 … for sambung', () => {
     const q = buildQueue(fatihah, { kind: 'sambung' }, 1)
     expect(q).toHaveLength(7)
-    expect(q[0]).toEqual({ start: 12.01, end: 18.78, label: 'Ayat 1' })
-    expect(q[2]).toEqual({ start: 12.01, end: 32.27, label: 'Ayat 1–3' })
+    expect(q[0]).toEqual({ start: 4.4, end: 10.41, label: 'Ayat 1' })
+    expect(q[2]).toEqual({ start: 4.4, end: 25.41, label: 'Ayat 1–3' })
     expect(q[6].end).toBe(67.94)
   })
   it('repeats every sambung step N times', () => {
     expect(buildQueue(fatihah, { kind: 'sambung' }, 2)).toHaveLength(14)
   })
-  it('can play the opening part alone', () => {
-    expect(buildQueue(fatihah, { kind: 'opening' }, 1)).toEqual([{ start: 4.4, end: 10.41, label: "Ta'awudz" }])
+  it('can play an opening part alone when a surah has one', () => {
+    const withOpening = { ...fatihah, opening: { label: 'Basmalah', text: '', start: 1, end: 3 } }
+    expect(buildQueue(withOpening, { kind: 'opening' }, 1)).toEqual([{ start: 1, end: 3, label: 'Basmalah' }])
+    expect(buildQueue(withOpening, { kind: 'full' }, 1)[0].start).toBe(1)
   })
 })
 
 describe('ayatAt', () => {
   it('finds the ayah being heard, including the pause after it', () => {
-    expect(ayatAt(fatihah, 5)).toBe(0) // opening
-    expect(ayatAt(fatihah, 13)).toBe(1)
-    expect(ayatAt(fatihah, 19.5)).toBe(1) // pause after ayah 1
-    expect(ayatAt(fatihah, 60)).toBe(7)
+    expect(ayatAt(fatihah, 5)).toBe(1)
+    expect(ayatAt(fatihah, 11)).toBe(1) // pause after ayah 1
+    expect(ayatAt(fatihah, 13)).toBe(2)
+    expect(ayatAt(fatihah, 52)).toBe(7) // first half of ayah 7
+    expect(ayatAt(fatihah, 60)).toBe(7) // second half
     expect(ayatAt(fatihah, 1)).toBeNull()
   })
 })

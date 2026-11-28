@@ -115,7 +115,7 @@ export function SurahDetail({ surah, player, onBack }: Props) {
       </div>
 
       <div className="ayat-list">
-        {row(0, surah.opening.label, surah.opening.text)}
+        {surah.opening && row(0, surah.opening.label, surah.opening.text)}
         {surah.ayat.map((a) => row(a.n, `Ayat ${a.n}`, a.text))}
       </div>
     </main>
