@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { bestPartition, skeleton } from './align.mjs'
+import { bestPartition, skeleton, vowelDifferences } from './align.mjs'
 
 describe('skeleton (Kemenag vs Uthmani spelling)', () => {
   const same = [
@@ -27,5 +27,15 @@ describe('bestPartition', () => {
   })
   it('gives up when there are fewer parts than ayat', () => {
     expect(bestPartition([6, 6], [10, 10, 10])).toBeNull()
+  })
+})
+
+describe('vowelDifferences', () => {
+  it('accepts the same ayah in Kemenag and Uthmani spelling', () => {
+    expect(vowelDifferences('صِرَاطَ الَّذِيْنَ اَنْعَمْتَ عَلَيْهِمْ', 'صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ')).toEqual([])
+    expect(vowelDifferences('وَالْعٰدِيٰتِ ضَبْحًاۙ', 'وَٱلْعَـٰدِيَـٰتِ ضَبْحًا')).toEqual([])
+  })
+  it('catches one changed vowel', () => {
+    expect(vowelDifferences('اَنْعَمْتَ', 'أَنْعَمْتُ')).toEqual(['ت a≠u'])
   })
 })

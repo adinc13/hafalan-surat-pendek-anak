@@ -21,13 +21,20 @@ export function SurahDetail({ surah, player, onBack }: Props) {
   else if (mine && mode?.kind === 'opening') current = 0
   else if (mine) current = ayatAt(surah, player.time)
 
-  // Keep the ayah being heard in view while playing.
+  // Load the mp3 as soon as the page opens, so the first tap plays at once (and iOS allows it).
+  useEffect(() => player.load(surah), [surah.id]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Bring the ayah being heard into view when it changes (not on every repeat of the same ayah).
   useEffect(() => {
-    if (current !== null && player.status === 'playing') rows.current[current]?.scrollIntoView({ behavior: 'smooth', block: 'center' })
-  }, [current, player.status])
+    if (current !== null && player.status !== 'stopped') rows.current[current]?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  }, [current]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const isOn = (kind: string, n?: number) => mode?.kind === kind && (n === undefined || (mode.kind === 'ayat' && mode.n === n))
-  const toggle = (on: boolean, start: () => void) => (on ? player.stop() : start())
+  // A quick double tap by a child should not stop what the first tap just started.
+  const toggle = (on: boolean, start: () => void) => {
+    if (!on) start()
+    else if (!player.justStarted()) player.stop()
+  }
 
   const row = (n: number, label: string, text: string, latin: string) => {
     const hidden = hideText && !revealed.includes(n)

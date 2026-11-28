@@ -42,7 +42,7 @@ export default function App() {
                     <button
                       className={`round ${playing ? 'on' : ''}`}
                       aria-label={playing ? 'Berhenti' : `Putar ${s.latin}`}
-                      onClick={() => (playing ? player.stop() : player.play(surah, { kind: 'full' }, 1))}
+                      onClick={() => (playing ? player.stop() : player.play(surah, { kind: 'full' }, 1, false))}
                     >
                       {playing ? '⏹' : '▶'}
                     </button>

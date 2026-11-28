@@ -1,32 +1,27 @@
-# React + TypeScript + Vite
+# Hafalan Surat Pendek
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Web untuk membantu anak menghafal 21 surat pendek (urutan Prioritas, Level 1–3). Putar satu surat atau satu ayat, ulang terus, ulang N kali, sambung bertahap (1, 1–2, 1–3 …), jeda "Giliranmu" untuk menirukan, sembunyikan teks untuk tes hafalan, atur kecepatan.
 
-Currently, two official plugins are available:
+## Data
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+`node scripts/build-data.mjs <folder mp3> [nomor surat…]` membuat `src/data/surahs.json` dan menyalin mp3 ke `public/audio/`:
 
-## React Compiler
+- **Teks Arab & latin:** Kemenag RI (Mushaf Standar Indonesia) lewat equran.id, dicocokkan dengan quran.com huruf per huruf dan harakat pendek per huruf. Beda konvensi tulis (alif kecil, ya' bertitik, letak hamzah) dinormalkan; beda huruf/harakat lain menggagalkan build.
+- **Batas ayat:** deteksi jeda hening (ffmpeg). Basmalah di awal rekaman dikenali dengan membandingkan bunyinya ke Al-Fatihah ayat 1, lalu dilewati (hanya Al-Fatihah yang memakai basmalah, sebagai ayat 1). Jeda di tengah ayat digabung berdasarkan panjang teks. Panjang audio tiap ayat harus 0,6–1,6× panjang yang diharapkan.
+- Peta khusus per surat bisa ditulis di `src/data/surah-list.json` (contoh: Al-Fatihah ayat 7 = potongan 7 + 8).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Jalankan
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev -- --host
+npm test
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Deploy: push ke `main` (GitHub Actions → GitHub Pages).
+
+## Atribusi
+
+- Teks & latin: Kemenag RI (Lajnah Pentashihan Mushaf Al-Qur'an), via equran.id.
+- Huruf: LPMQ Isep Misbah — Kemenag RI.
+- Audio: murattal anak (sumber milik pembuatnya).

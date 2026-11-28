@@ -4,21 +4,45 @@
 // silence detection (must give exactly 1 opening part + N ayat), and a length sanity check.
 import { execFileSync } from 'node:child_process'
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs'
-import { bestPartition, dtw, features, silences, skeleton } from './align.mjs'
+import { bestPartition, dtw, features, silences, skeleton, vowelDifferences } from './align.mjs'
 import { SURAHS } from './surahs.mjs'
 
 const [folder, ...only] = process.argv.slice(2)
 if (!folder) throw new Error('usage: node scripts/build-data.mjs <mp3 folder> [surah numbers...]')
 const OUT = 'src/data/surahs.json'
 
+// Known typos in the Latin source, fixed here on purpose (found by the independent audit).
+const LATIN_FIXES = {
+  '106:2': ['´lāfihim', 'Īlāfihim'], // U+00B4 instead of Ī
+}
+
 // Main text + Latin: Kemenag RI (Mushaf Standar Indonesia) via equran.id.
 // Check: quran.com (Uthmani). Both must have the same letters in every ayah.
 async function fetchText(n) {
   const k = (await (await fetch(`https://equran.id/api/v2/surat/${n}`)).json()).data.ayat
   const q = (await (await fetch(`https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=${n}`)).json()).verses
-  const bad = k.map((a, i) => (skeleton(a.teksArab) === skeleton(q[i]?.text_uthmani ?? '') ? null : i + 1)).filter(Boolean)
+  // Letters must match, and every short vowel both texts mark must match too.
+  const bad = k
+    .map((a, i) => {
+      const u = q[i]?.text_uthmani ?? ''
+      if (skeleton(a.teksArab) !== skeleton(u)) return `${i + 1} (huruf)`
+      const v = vowelDifferences(a.teksArab, u)
+      return v.length ? `${i + 1} (harakat: ${v.join(', ')})` : null
+    })
+    .filter(Boolean)
   if (q.length !== k.length) bad.push(`jumlah ayat ${k.length} vs ${q.length}`)
-  return { text: k.map((a) => a.teksArab.trim()), latin: k.map((a) => a.teksLatin.trim()), bad }
+  const latin = k.map((a, i) => {
+    const fix = LATIN_FIXES[`${n}:${i + 1}`]
+    const t = a.teksLatin.trim()
+    if (fix && !t.includes(fix[0])) throw new Error(`koreksi latin ${n}:${i + 1} tidak cocok lagi — cek sumbernya`)
+    return fix ? t.replace(fix[0], fix[1]) : t
+  })
+  // Latin may only use letters, the transliteration marks and punctuation.
+  latin.forEach((t, i) => {
+    const odd = t.replace(/[A-Za-zāīūĀĪŪḥḤṣṢḍḌṭṬẓẒżŻṡṠ‘’'\-,.;:!?() ]/g, '')
+    if (odd) bad.push(`${i + 1} (latin: karakter aneh «${odd}»)`)
+  })
+  return { text: k.map((a) => a.teksArab.trim()), latin, bad }
 }
 
 // Reference basmalah: Al-Fatihah ayah 1 (4.4–10.41 s), same reciter as every other surah.

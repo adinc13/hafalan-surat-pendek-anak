@@ -136,3 +136,31 @@ export const skeleton = (t) =>
     .replace(/\u0649/g, '\u064A') // dotless = dotted final ya'
     .replace(/\u0621/g, '') // a lone hamza sits on a seat in the other spelling
 
+
+// Short vowels per consonant (fatha/kasra/damma, tanween counted as its vowel). Long-vowel
+// letters, hamza seats and tatweel are skipped because the two spellings place them differently.
+const VOWEL = { 'َ': 'a', 'ً': 'a', 'ِ': 'i', 'ٍ': 'i', 'ُ': 'u', 'ٌ': 'u' }
+const NOT_CONSONANT = new Set([...'اويىءأإآؤئٱ'])
+function vowelsOf(t) {
+  t = t.normalize('NFC').replace(/ى([ً-ْ]*)ٕ/g, 'ئ$1')
+  const out = []
+  let cur = null
+  for (const ch of t) {
+    if ((/[ب-ي]/.test(ch) && ch !== 'ـ') || ch === 'ة') {
+      if (cur) out.push(cur)
+      cur = NOT_CONSONANT.has(ch) ? null : { ch, v: '' }
+    } else if (VOWEL[ch] && cur) cur.v = VOWEL[ch]
+  }
+  if (cur) out.push(cur)
+  return out
+}
+
+/**
+ * Consonants whose short vowel differs between two spellings of an ayah ([] = same).
+ * Only compares where both texts mark a vowel (Kemenag writes sukun where Uthmani writes nothing).
+ */
+export function vowelDifferences(a, b) {
+  const x = vowelsOf(a), y = vowelsOf(b)
+  if (x.length !== y.length) return [`jumlah konsonan ${x.length} vs ${y.length}`]
+  return x.flatMap((c, i) => (c.ch !== y[i].ch ? [`huruf ke-${i + 1} ${c.ch}≠${y[i].ch}`] : c.v && y[i].v && c.v !== y[i].v ? [`${c.ch} ${c.v}≠${y[i].v}`] : []))
+}
