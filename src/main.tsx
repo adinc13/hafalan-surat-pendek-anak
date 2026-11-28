@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import '@fontsource/fredoka/500.css'
-import '@fontsource/fredoka/700.css'
+import '@fontsource/plus-jakarta-sans/500.css'
+import '@fontsource/plus-jakarta-sans/700.css'
 import './theme.css'
 import App from './App.tsx'
 

@@ -31,146 +31,188 @@
      8
     ]
    ]
-  }
+  },
+  "arabic": "الفاتحة",
+  "arti": "Pembukaan"
  },
  {
   "number": 108,
   "latin": "Al-Kautsar",
   "level": "Level 1",
   "ayat": 3,
-  "file": "08 - Al-Kautsar.mp3"
+  "file": "08 - Al-Kautsar.mp3",
+  "arabic": "الكوثر",
+  "arti": "Pemberian Yang Banyak"
  },
  {
   "number": 103,
   "latin": "Al-'Asr",
   "level": "Level 1",
   "ayat": 3,
-  "file": "13 - Al-Asr.mp3"
+  "file": "13 - Al-Asr.mp3",
+  "arabic": "العصر",
+  "arti": "Masa"
  },
  {
   "number": 112,
   "latin": "Al-Ikhlas",
   "level": "Level 1",
   "ayat": 4,
-  "file": "04 - Al-Ikhlas.mp3"
+  "file": "04 - Al-Ikhlas.mp3",
+  "arabic": "الاخلاص",
+  "arti": "Ikhlas"
  },
  {
   "number": 106,
   "latin": "Quraisy",
   "level": "Level 1",
   "ayat": 4,
-  "file": "10 - Quraisy.mp3"
+  "file": "10 - Quraisy.mp3",
+  "arabic": "قريش",
+  "arti": "Quraisy"
  },
  {
   "number": 110,
   "latin": "An-Nasr",
   "level": "Level 1",
   "ayat": 3,
-  "file": "06 - An-Nasr.mp3"
+  "file": "06 - An-Nasr.mp3",
+  "arabic": "النصر",
+  "arti": "Pertolongan"
  },
  {
   "number": 114,
   "latin": "An-Nas",
   "level": "Level 1",
   "ayat": 6,
-  "file": "02 - An-Nas.mp3"
+  "file": "02 - An-Nas.mp3",
+  "arabic": "الناس",
+  "arti": "Manusia"
  },
  {
   "number": 105,
   "latin": "Al-Fil",
   "level": "Level 2",
   "ayat": 5,
-  "file": "11 - Al-Fil.mp3"
+  "file": "11 - Al-Fil.mp3",
+  "arabic": "الفيل",
+  "arti": "Gajah"
  },
  {
   "number": 111,
   "latin": "Al-Lahab",
   "level": "Level 2",
   "ayat": 5,
-  "file": "05 - Al-Lahab.mp3"
+  "file": "05 - Al-Lahab.mp3",
+  "arabic": "اللهب",
+  "arti": "Api Yang Bergejolak"
  },
  {
   "number": 113,
   "latin": "Al-Falaq",
   "level": "Level 2",
   "ayat": 5,
-  "file": "03 - Al-Falaq.mp3"
+  "file": "03 - Al-Falaq.mp3",
+  "arabic": "الفلق",
+  "arti": "Subuh"
  },
  {
   "number": 107,
   "latin": "Al-Ma'un",
   "level": "Level 2",
   "ayat": 7,
-  "file": "09 - Al-Ma'un.mp3"
+  "file": "09 - Al-Ma'un.mp3",
+  "arabic": "الماعون",
+  "arti": "Barang Yang Berguna"
  },
  {
   "number": 109,
   "latin": "Al-Kafirun",
   "level": "Level 2",
   "ayat": 6,
-  "file": "07 - Al-Kafirun.mp3"
+  "file": "07 - Al-Kafirun.mp3",
+  "arabic": "الكٰفرون",
+  "arti": "Orang-Orang Kafir"
  },
  {
   "number": 94,
   "latin": "Al-Insyirah",
   "level": "Level 2",
   "ayat": 8,
-  "file": "22 - Al-Insyirah.mp3"
+  "file": "22 - Al-Insyirah.mp3",
+  "arabic": "الشرح",
+  "arti": "Lapang"
  },
  {
   "number": 102,
   "latin": "At-Takatsur",
   "level": "Level 2",
   "ayat": 8,
-  "file": "14 - At-Takatsur.mp3"
+  "file": "14 - At-Takatsur.mp3",
+  "arabic": "التكاثر",
+  "arti": "Bermegah-Megahan"
  },
  {
   "number": 97,
   "latin": "Al-Qadr",
   "level": "Level 2",
   "ayat": 5,
-  "file": "19 - Al-Qadr.mp3"
+  "file": "19 - Al-Qadr.mp3",
+  "arabic": "القدر",
+  "arti": "Kemuliaan"
  },
  {
   "number": 104,
   "latin": "Al-Humazah",
   "level": "Level 3",
   "ayat": 9,
-  "file": "12 - Al-Humazah.mp3"
+  "file": "12 - Al-Humazah.mp3",
+  "arabic": "الهمزة",
+  "arti": "Pengumpat"
  },
  {
   "number": 95,
   "latin": "At-Tin",
   "level": "Level 3",
   "ayat": 8,
-  "file": "21 - At-Tin.mp3"
+  "file": "21 - At-Tin.mp3",
+  "arabic": "التين",
+  "arti": "Buah Tin"
  },
  {
   "number": 99,
   "latin": "Az-Zalzalah",
   "level": "Level 3",
   "ayat": 8,
-  "file": "17 - Az-Zalzalah.mp3"
+  "file": "17 - Az-Zalzalah.mp3",
+  "arabic": "الزلزلة",
+  "arti": "Guncangan"
  },
  {
   "number": 101,
   "latin": "Al-Qari'ah",
   "level": "Level 3",
   "ayat": 11,
-  "file": "15 - Al-Qariah.mp3"
+  "file": "15 - Al-Qariah.mp3",
+  "arabic": "القارعة",
+  "arti": "Hari Kiamat"
  },
  {
   "number": 93,
   "latin": "Ad-Duha",
   "level": "Level 3",
   "ayat": 11,
-  "file": "23 - Ad-Duha.mp3"
+  "file": "23 - Ad-Duha.mp3",
+  "arabic": "الضحى",
+  "arti": "Duha"
  },
  {
   "number": 100,
   "latin": "Al-'Adiyat",
   "level": "Level 3",
   "ayat": 11,
-  "file": "16 - Al-Adiyat.mp3"
+  "file": "16 - Al-Adiyat.mp3",
+  "arabic": "العٰديٰت",
+  "arti": "Kuda Yang Berlari Kencang"
  }
 ]

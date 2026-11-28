@@ -1,13 +1,15 @@
+import { ArrowLeft, Eye, EyeOff, Layers, Mic, Play, Repeat, Square } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { ayatAt, type Surah } from './lib/queue'
 import type { Player } from './lib/usePlayer'
+import { Rosette } from './Rosette'
 
-type Props = { surah: Surah; player: Player; onBack: () => void }
+type Props = { surah: Surah; info: { arabic: string; arti: string; level: string }; player: Player; onBack: () => void }
 
 const REPEATS = [1, 3, 5, 10]
 
 /** One surah: play all / loop, build-up practice, and per-ayah play & loop. */
-export function SurahDetail({ surah, player, onBack }: Props) {
+export function SurahDetail({ surah, info, player, onBack }: Props) {
   const [repeat, setRepeat] = useState(1)
   const [hideText, setHideText] = useState(false)
   const [revealed, setRevealed] = useState<number[]>([])
@@ -36,46 +38,37 @@ export function SurahDetail({ surah, player, onBack }: Props) {
     else if (!player.justStarted()) player.stop()
   }
 
-  const row = (n: number, label: string, text: string, latin: string) => {
+  const fullOn = isOn('full') && !player.loop
+  const fullLoopOn = isOn('full') && player.loop
+
+  const row = (n: number, text: string, latin: string) => {
     const hidden = hideText && !revealed.includes(n)
-    const playingThis = isOn(n === 0 ? 'opening' : 'ayat', n === 0 ? undefined : n)
+    const playing = isOn('ayat', n) && !player.loop
+    const looping = isOn('ayat', n) && player.loop
+    const reveal = () => hidden && setRevealed((r) => [...r, n])
     return (
-      <div key={n} ref={(el) => { rows.current[n] = el }} className={`ayat-row ${current === n ? 'now' : ''} ${n === 0 ? 'opening' : ''}`}>
-        <div className="ayat-head">
-          <span className="ayat-num">{label}</span>
-          <div className="ayat-btns">
+      <div key={n} ref={(el) => { rows.current[n] = el }} className={`ayah ${current === n ? 'now' : ''}`}>
+        <div className="ayah-bar">
+          <Rosette n={n} size={34} active={current === n} />
+          <div className="ayah-actions">
             <button
-              className={`round small ${playingThis && !player.loop ? 'on' : ''}`}
-              aria-label={`Putar ${label}`}
-              onClick={() =>
-                toggle(playingThis && !player.loop, () => player.play(surah, n === 0 ? { kind: 'opening' } : { kind: 'ayat', n }, repeat, false))
-              }
+              className={`icon-btn ${playing ? 'on' : ''}`}
+              aria-label={playing ? `Berhenti ayat ${n}` : `Putar ayat ${n}`}
+              onClick={() => toggle(playing, () => player.play(surah, { kind: 'ayat', n }, repeat, false))}
             >
-              {playingThis && !player.loop ? '⏹' : '▶'}
+              {playing ? <Square size={16} fill="currentColor" /> : <Play size={17} fill="currentColor" />}
             </button>
-            {n > 0 && (
-              <button
-                className={`round small ${playingThis && player.loop ? 'on' : ''}`}
-                aria-label={`Ulang terus ayat ${n}`}
-                onClick={() => toggle(playingThis && player.loop, () => player.play(surah, { kind: 'ayat', n }, 1, true))}
-              >
-                🔁
-              </button>
-            )}
+            <button
+              className={`icon-btn ${looping ? 'on' : ''}`}
+              aria-label={`Ulang terus ayat ${n}`}
+              onClick={() => toggle(looping, () => player.play(surah, { kind: 'ayat', n }, 1, true))}
+            >
+              <Repeat size={17} />
+            </button>
           </div>
         </div>
-        <p
-          className={`arab ${hidden ? 'hidden' : ''}`}
-          dir="rtl"
-          lang="ar"
-          onClick={() => hidden && setRevealed((r) => [...r, n])}
-        >
-          {text}
-          {n > 0 && <span className="end-mark"> ﴿{n.toLocaleString('ar-EG')}﴾</span>}
-        </p>
-        <p className={`latin ${hidden ? 'hidden' : ''}`} onClick={() => hidden && setRevealed((r) => [...r, n])}>
-          {latin}
-        </p>
+        <p className={`arab ${hidden ? 'hidden' : ''}`} dir="rtl" lang="ar" onClick={reveal}>{text}</p>
+        <p className={`latin ${hidden ? 'hidden' : ''}`} onClick={reveal}>{latin}</p>
       </div>
     )
   }
@@ -83,63 +76,76 @@ export function SurahDetail({ surah, player, onBack }: Props) {
   return (
     <main className="page detail">
       <header className="detail-head">
-        <button className="round" onClick={onBack} aria-label="Kembali">←</button>
-        <div>
-          <h1 className="title small">{surah.latin}</h1>
-          <span className="meta">{surah.ayat.length} ayat · {surah.level}</span>
+        <button className="icon-btn ghost" onClick={onBack} aria-label="Kembali"><ArrowLeft size={22} /></button>
+        <div className="detail-title">
+          <h1>{surah.latin}</h1>
+          <p className="meta">{info.arti} · {surah.ayat.length} ayat · {info.level}</p>
         </div>
+        <span className="arabic-name big" lang="ar">{info.arabic}</span>
       </header>
 
-      <div className="controls">
+      <section className="panel">
+        <div className="main-actions">
+          <button
+            className={`btn primary ${fullOn ? 'on' : ''}`}
+            onClick={() => toggle(fullOn, () => player.play(surah, { kind: 'full' }, repeat, false))}
+          >
+            {fullOn ? <Square size={16} fill="currentColor" /> : <Play size={18} fill="currentColor" />}
+            {fullOn ? 'Berhenti' : 'Putar semua'}
+          </button>
+          <button
+            className={`btn ${fullLoopOn ? 'on' : ''}`}
+            aria-pressed={fullLoopOn}
+            onClick={() => toggle(fullLoopOn, () => player.play(surah, { kind: 'full' }, repeat, true))}
+          >
+            <Repeat size={18} /> Ulang terus
+          </button>
+        </div>
         <button
-          className={`pill big ${isOn('full') && !player.loop ? 'on' : ''}`}
-          onClick={() => toggle(isOn('full') && !player.loop, () => player.play(surah, { kind: 'full' }, repeat, false))}
-        >
-          {isOn('full') && !player.loop ? '⏹ Berhenti' : '▶ Putar semua'}
-        </button>
-        <button
-          className={`pill big ${isOn('full') && player.loop ? 'on' : ''}`}
-          onClick={() => toggle(isOn('full') && player.loop, () => player.play(surah, { kind: 'full' }, repeat, true))}
-        >
-          🔁 Ulang terus
-        </button>
-        <button
-          className={`pill big wide ${isOn('sambung') ? 'on' : ''}`}
+          className={`btn wide ${isOn('sambung') ? 'on' : ''}`}
+          aria-pressed={isOn('sambung')}
           onClick={() => toggle(isOn('sambung'), () => player.play(surah, { kind: 'sambung' }, repeat, false))}
         >
-          {isOn('sambung') ? '⏹ Berhenti' : '🧩 Sambung bertahap: 1, 1–2, 1–3 …'}
+          <Layers size={18} /> {isOn('sambung') ? 'Berhenti' : 'Sambung bertahap'}
+          <span className="hint">1 → 1–2 → 1–3 …</span>
         </button>
-      </div>
 
-      <div className="settings">
-        <div className="setting">
-          <span>Ulang tiap ayat (juga untuk Putar semua)</span>
-          <div className="chips">
+        <div className="setting-row">
+          <span className="setting-label">Ulang tiap ayat</span>
+          <div className="segmented" role="radiogroup" aria-label="Ulang tiap ayat">
             {REPEATS.map((r) => (
-              <button key={r} className={`chip ${repeat === r ? 'on' : ''}`} onClick={() => setRepeat(r)}>{r}×</button>
+              <button key={r} role="radio" aria-checked={repeat === r} className={repeat === r ? 'on' : ''} onClick={() => setRepeat(r)}>
+                {r}×
+              </button>
             ))}
           </div>
         </div>
-        <div className="setting">
-          <button className={`chip ${player.turn ? 'on' : ''}`} onClick={() => player.setTurn(!player.turn)}>
-            🗣️ Giliranmu (jeda untuk menirukan)
-          </button>
-          <button className={`chip ${hideText ? 'on' : ''}`} onClick={() => { setHideText(!hideText); setRevealed([]) }}>
-            🙈 Sembunyikan teks
-          </button>
-        </div>
-      </div>
+        <button className="switch-row" role="switch" aria-checked={player.turn} onClick={() => player.setTurn(!player.turn)}>
+          <Mic size={18} className="switch-icon" />
+          <span className="switch-text">
+            Giliranmu
+            <small>Jeda setelah tiap ayat untuk menirukan</small>
+          </span>
+          <span className={`switch ${player.turn ? 'on' : ''}`} />
+        </button>
+        <button className="switch-row" role="switch" aria-checked={hideText} onClick={() => { setHideText(!hideText); setRevealed([]) }}>
+          {hideText ? <EyeOff size={18} className="switch-icon" /> : <Eye size={18} className="switch-icon" />}
+          <span className="switch-text">
+            Sembunyikan teks
+            <small>Ketuk ayat untuk membuka</small>
+          </span>
+          <span className={`switch ${hideText ? 'on' : ''}`} />
+        </button>
+      </section>
 
-      <div className="ayat-list">
-        {surah.opening && row(0, surah.opening.label, surah.opening.text, surah.opening.latin)}
-        {surah.ayat.map((a) => row(a.n, `Ayat ${a.n}`, a.text, a.latin))}
+      <div className="ayah-list">
+        {surah.ayat.map((a) => row(a.n, a.text, a.latin))}
       </div>
 
       <p className="source">
-        Teks Arab &amp; latin: Kemenag RI (Mushaf Standar Indonesia), diambil lewat equran.id dan dicocokkan huruf per huruf
-        dengan quran.com. Cek sendiri:{' '}
+        Teks Arab &amp; latin: Kemenag RI (Mushaf Standar Indonesia), dicocokkan huruf dan harakat dengan quran.com.{' '}
         <a href={`https://quran.kemenag.go.id/quran/per-ayat/surah/${surah.number}`} target="_blank" rel="noreferrer">
-          quran.kemenag.go.id
+          Cek di quran.kemenag.go.id
         </a>
       </p>
     </main>

@@ -6,37 +6,32 @@
 }
 
 :root {
-  --tinta: #2E3A59;
-  --rumput: #7DD87A;
-  --mentari: #FFD24D;
-  --ungu: #8B6CF6;
-  --redup: #C9D3E3;
-  --fun: 'Fredoka', system-ui, sans-serif;
-  --arab: 'LPMQ Isep Misbah', 'Amiri Quran', serif;
+  --paper: #FAF6EE;
+  --card: #FFFFFF;
+  --line: #E8E0CF;
+  --ink: #1D2A26;
+  --muted: #6B7A74;
+  --green: #0E6B57;
+  --green-dark: #0A5545;
+  --green-soft: #E3F1EC;
+  --gold: #C79A3A;
+  --gold-soft: #FBF1DA;
+  --ui: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --arab: 'LPMQ Isep Misbah', serif;
+  --radius: 16px;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
 html, body, #root { margin: 0; min-height: 100%; }
 body {
-  background: linear-gradient(180deg, #6CC8FF 0%, #A9E1FF 40%, #E3F5FF 100%) fixed;
-  color: var(--tinta);
-  font-family: var(--fun);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--ui);
   -webkit-tap-highlight-color: transparent;
   overflow-x: hidden;
 }
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: -1;
-  background:
-    radial-gradient(ellipse 90px 34px at 12% 10%, #fff 98%, transparent),
-    radial-gradient(ellipse 60px 28px at 20% 7%, #fff 98%, transparent),
-    radial-gradient(ellipse 110px 38px at 84% 18%, rgb(255 255 255 / 85%) 98%, transparent),
-    radial-gradient(ellipse 140% 120px at 50% 100%, #8EE07F 98%, transparent);
-}
-button { font: inherit; color: inherit; border: none; cursor: pointer; background: none; }
+button { font: inherit; color: inherit; border: none; cursor: pointer; background: none; padding: 0; }
+button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
