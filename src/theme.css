@@ -23,8 +23,10 @@
 }
 * { box-sizing: border-box; }
 html, body, #root { margin: 0; min-height: 100%; }
-/* Paint the whole canvas (overscroll, safe area under the player bar) in the page colour. */
-html { background: var(--paper); }
+/* The canvas outside the page (home-indicator area under the player bar) matches the white player bar;
+   the page itself stays paper-coloured via body. The top strip follows the theme-color meta. */
+html { background: #FFFFFF; }
+body { min-height: 100vh; min-height: 100dvh; }
 body {
   background: var(--paper);
   color: var(--ink);
