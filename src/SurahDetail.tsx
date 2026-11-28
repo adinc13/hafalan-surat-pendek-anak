@@ -93,13 +93,13 @@ export function SurahDetail({ surah, player, onBack }: Props) {
       <div className="controls">
         <button
           className={`pill big ${isOn('full') && !player.loop ? 'on' : ''}`}
-          onClick={() => toggle(isOn('full') && !player.loop, () => player.play(surah, { kind: 'full' }, 1, false))}
+          onClick={() => toggle(isOn('full') && !player.loop, () => player.play(surah, { kind: 'full' }, repeat, false))}
         >
           {isOn('full') && !player.loop ? '⏹ Berhenti' : '▶ Putar semua'}
         </button>
         <button
           className={`pill big ${isOn('full') && player.loop ? 'on' : ''}`}
-          onClick={() => toggle(isOn('full') && player.loop, () => player.play(surah, { kind: 'full' }, 1, true))}
+          onClick={() => toggle(isOn('full') && player.loop, () => player.play(surah, { kind: 'full' }, repeat, true))}
         >
           🔁 Ulang terus
         </button>
@@ -113,7 +113,7 @@ export function SurahDetail({ surah, player, onBack }: Props) {
 
       <div className="settings">
         <div className="setting">
-          <span>Ulang tiap ayat</span>
+          <span>Ulang tiap ayat (juga untuk Putar semua)</span>
           <div className="chips">
             {REPEATS.map((r) => (
               <button key={r} className={`chip ${repeat === r ? 'on' : ''}`} onClick={() => setRepeat(r)}>{r}×</button>

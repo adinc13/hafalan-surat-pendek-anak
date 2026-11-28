@@ -13,6 +13,15 @@ describe('buildQueue', () => {
     expect(fatihah.ayat[0]).toMatchObject({ n: 1, start: 4.4, end: 10.41 })
     expect(fatihah.ayat[6]).toMatchObject({ n: 7, start: 49.48, end: 67.94 })
   })
+  it('plays the whole surah ayah by ayah, each N times, when asked', () => {
+    const q = buildQueue(fatihah, { kind: 'full' }, 3, true)
+    expect(q).toHaveLength(21)
+    expect(q.slice(0, 4).map((x) => x.label)).toEqual(['Ayat 1', 'Ayat 1', 'Ayat 1', 'Ayat 2'])
+    expect(q[0]).toEqual({ start: 4.4, end: 10.41, label: 'Ayat 1' })
+  })
+  it('plays ayah by ayah once each for the "your turn" gap', () => {
+    expect(buildQueue(fatihah, { kind: 'full' }, 1, true)).toHaveLength(7)
+  })
   it('plays one ayah N times', () => {
     const q = buildQueue(fatihah, { kind: 'ayat', n: 3 }, 3)
     expect(q).toHaveLength(3)

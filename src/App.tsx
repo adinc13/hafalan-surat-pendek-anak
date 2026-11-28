@@ -30,7 +30,6 @@ export default function App() {
             <h2 className="level">{level}</h2>
             {list.filter((s) => s.level === level).map((s) => {
               const surah = SURAHS.find((x) => x.number === s.number)
-              const playing = player.surah?.number === s.number && player.mode?.kind === 'full' && player.status !== 'stopped'
               return (
                 <div key={s.number} className={`surah-card ${surah ? '' : 'soon'}`}>
                   <button className="surah-open" disabled={!surah} onClick={() => surah && setOpen(surah)}>
@@ -40,11 +39,15 @@ export default function App() {
                   </button>
                   {surah && (
                     <button
-                      className={`round ${playing ? 'on' : ''}`}
-                      aria-label={playing ? 'Berhenti' : `Putar ${s.latin}`}
-                      onClick={() => (playing ? player.stop() : player.play(surah, { kind: 'full' }, 1, false))}
+                      className="round"
+                      aria-label={`Putar ${s.latin}`}
+                      onClick={() => {
+                        // Play and go straight to the surah page, where all the controls are.
+                        player.play(surah, { kind: 'full' }, 1, false)
+                        setOpen(surah)
+                      }}
                     >
-                      {playing ? '⏹' : '▶'}
+                      ▶
                     </button>
                   )}
                 </div>

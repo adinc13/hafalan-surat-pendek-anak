@@ -14,12 +14,17 @@ export type Surah = {
 export type Mode = { kind: 'full' } | { kind: 'opening' } | { kind: 'ayat'; n: number } | { kind: 'sambung' }
 export type QueueItem = Part & { label: string }
 
-/** Ranges of the mp3 to play in order; each step is repeated `repeat` times. */
-export function buildQueue(s: Surah, mode: Mode, repeat: number): QueueItem[] {
+/**
+ * Ranges of the mp3 to play in order; each step is repeated `repeat` times.
+ * byAyah: play the whole surah ayah by ayah (needed for "repeat each ayah" and "your turn");
+ * otherwise the whole surah is one range, the recording as it is.
+ */
+export function buildQueue(s: Surah, mode: Mode, repeat: number, byAyah = false): QueueItem[] {
   const last = s.ayat[s.ayat.length - 1]
   const first = s.opening ?? s.ayat[0]
   let steps: QueueItem[]
-  if (mode.kind === 'full') steps = [{ start: first.start, end: last.end, label: 'Semua' }]
+  if (mode.kind === 'full' && (byAyah || repeat > 1)) steps = s.ayat.map((a) => ({ start: a.start, end: a.end, label: `Ayat ${a.n}` }))
+  else if (mode.kind === 'full') steps = [{ start: first.start, end: last.end, label: 'Semua' }]
   else if (mode.kind === 'opening') steps = s.opening ? [{ start: s.opening.start, end: s.opening.end, label: s.opening.label }] : []
   else if (mode.kind === 'ayat') {
     const a = s.ayat[mode.n - 1]

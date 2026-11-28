@@ -144,7 +144,7 @@ export function usePlayer() {
     audio.playbackRate = rate
     setSurah(s)
     setMode(m)
-    rt.current.queue = buildQueue(s, m, repeat)
+    rt.current.queue = buildQueue(s, m, repeat, rt.current.turn)
     rt.current.index = 0
     rt.current.startedAt = Date.now()
     setLoop(loopIt)
