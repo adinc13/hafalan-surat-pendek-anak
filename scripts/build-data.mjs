@@ -71,9 +71,9 @@ for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x
   copyFileSync(src, `public/audio/${id}.mp3`)
   const entry = {
     id, number: s.number, latin: s.latin, level: s.level, audio: `audio/${id}.mp3`,
-    opening: map.opening
-      ? { label: 'Basmalah', text: (await fetchText(1)).text[0], latin: (await fetchText(1)).latin[0], ...join(map.opening) }
-      : null,
+    // The basmalah part is detected (so ayah 1 starts after it) but not offered: it belongs only
+    // to Al-Fatihah, where it is ayah 1. Parent's choice.
+    opening: null,
     ayat: text.map((t, i) => ({ n: i + 1, text: t, latin: latin[i], ...join(map.ayat[i]) })),
   }
   const at = result.findIndex((x) => x.number === s.number)

@@ -64,13 +64,7 @@
   "latin": "Al-Kautsar",
   "level": "Level 1",
   "audio": "audio/al-kautsar.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.8,
-   "end": 10.82
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -101,13 +95,7 @@
   "latin": "Al-'Asr",
   "level": "Level 1",
   "audio": "audio/al-asr.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.94,
-   "end": 10.96
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -138,13 +126,7 @@
   "latin": "Al-Ikhlas",
   "level": "Level 1",
   "audio": "audio/al-ikhlas.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.29,
-   "end": 10.31
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -182,13 +164,7 @@
   "latin": "Quraisy",
   "level": "Level 1",
   "audio": "audio/quraisy.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.79,
-   "end": 10.81
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -226,13 +202,7 @@
   "latin": "An-Nasr",
   "level": "Level 1",
   "audio": "audio/an-nasr.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.99,
-   "end": 11.01
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -263,13 +233,7 @@
   "latin": "An-Nas",
   "level": "Level 1",
   "audio": "audio/an-nas.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.09,
-   "end": 9.99
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -321,13 +285,7 @@
   "latin": "Al-Fil",
   "level": "Level 2",
   "audio": "audio/al-fil.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.15,
-   "end": 10.17
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -372,13 +330,7 @@
   "latin": "Al-Lahab",
   "level": "Level 2",
   "audio": "audio/al-lahab.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.68,
-   "end": 10.7
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -423,13 +375,7 @@
   "latin": "Al-Falaq",
   "level": "Level 2",
   "audio": "audio/al-falaq.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.37,
-   "end": 10.39
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -474,13 +420,7 @@
   "latin": "Al-Ma'un",
   "level": "Level 2",
   "audio": "audio/al-ma-un.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.28,
-   "end": 10.3
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -539,13 +479,7 @@
   "latin": "Al-Kafirun",
   "level": "Level 2",
   "audio": "audio/al-kafirun.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 5.42,
-   "end": 11.44
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -597,13 +531,7 @@
   "latin": "Al-Insyirah",
   "level": "Level 2",
   "audio": "audio/al-insyirah.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 6.17,
-   "end": 12.19
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -669,13 +597,7 @@
   "latin": "At-Takatsur",
   "level": "Level 2",
   "audio": "audio/at-takatsur.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 6.4,
-   "end": 12.42
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -741,13 +663,7 @@
   "latin": "Al-Qadr",
   "level": "Level 2",
   "audio": "audio/al-qadr.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 4.53,
-   "end": 10.55
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -792,13 +708,7 @@
   "latin": "Al-Humazah",
   "level": "Level 3",
   "audio": "audio/al-humazah.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 5.46,
-   "end": 11.48
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -871,13 +781,7 @@
   "latin": "At-Tin",
   "level": "Level 3",
   "audio": "audio/at-tin.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 7.03,
-   "end": 13.05
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -943,13 +847,7 @@
   "latin": "Az-Zalzalah",
   "level": "Level 3",
   "audio": "audio/az-zalzalah.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 5.96,
-   "end": 11.98
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -1015,13 +913,7 @@
   "latin": "Al-Qari'ah",
   "level": "Level 3",
   "audio": "audio/al-qari-ah.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 5.93,
-   "end": 11.95
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -1108,13 +1000,7 @@
   "latin": "Ad-Duha",
   "level": "Level 3",
   "audio": "audio/ad-duha.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 5.33,
-   "end": 11.34
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
@@ -1201,13 +1087,7 @@
   "latin": "Al-'Adiyat",
   "level": "Level 3",
   "audio": "audio/al-adiyat.mp3",
-  "opening": {
-   "label": "Basmalah",
-   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
-   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
-   "start": 5.29,
-   "end": 11.31
-  },
+  "opening": null,
   "ayat": [
    {
     "n": 1,
