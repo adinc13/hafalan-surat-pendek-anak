@@ -23,6 +23,8 @@
 }
 * { box-sizing: border-box; }
 html, body, #root { margin: 0; min-height: 100%; }
+/* Paint the whole canvas (overscroll, safe area under the player bar) in the page colour. */
+html { background: var(--paper); }
 body {
   background: var(--paper);
   color: var(--ink);

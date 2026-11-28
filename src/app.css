@@ -107,8 +107,7 @@
   position: fixed; left: 0; right: 0; bottom: 0;
   display: flex; align-items: center; gap: 8px;
   padding: 10px max(12px, calc((100vw - 680px) / 2 + 12px)) calc(10px + env(safe-area-inset-bottom));
-  background: rgb(255 255 255 / 94%);
-  backdrop-filter: blur(10px);
+  background: #FFFFFF;
   border-top: 1px solid var(--line);
 }
 .now-playing { flex: 1; min-width: 0; display: grid; font-size: 13px; line-height: 1.35; }
