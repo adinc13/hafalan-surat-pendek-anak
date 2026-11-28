@@ -57,5 +57,1235 @@
     "end": 67.94
    }
   ]
+ },
+ {
+  "id": "al-kautsar",
+  "number": 108,
+  "latin": "Al-Kautsar",
+  "level": "Level 1",
+  "audio": "audio/al-kautsar.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.8,
+   "end": 10.82
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اِنَّآ اَعْطَيْنٰكَ الْكَوْثَرَۗ",
+    "latin": "Innā a‘ṭainākal-kauṡar(a).",
+    "start": 12.58,
+    "end": 18.86
+   },
+   {
+    "n": 2,
+    "text": "فَصَلِّ لِرَبِّكَ وَانْحَرْۗ",
+    "latin": "Faṣalli lirabbika wanḥar.",
+    "start": 20.19,
+    "end": 24.35
+   },
+   {
+    "n": 3,
+    "text": "اِنَّ شَانِئَكَ هُوَ الْاَبْتَرُ ࣖ",
+    "latin": "Inna syāni'aka huwal-abtar(u).",
+    "start": 25.88,
+    "end": 30.67
+   }
+  ]
+ },
+ {
+  "id": "al-asr",
+  "number": 103,
+  "latin": "Al-'Asr",
+  "level": "Level 1",
+  "audio": "audio/al-asr.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.94,
+   "end": 10.96
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "وَالْعَصْرِۙ",
+    "latin": "Wal-‘aṣr(i).",
+    "start": 12.54,
+    "end": 14.62
+   },
+   {
+    "n": 2,
+    "text": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
+    "latin": "Innal-insāna lafī khusr(in).",
+    "start": 15.94,
+    "end": 21.04
+   },
+   {
+    "n": 3,
+    "text": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
+    "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+    "start": 22.74,
+    "end": 34.1
+   }
+  ]
+ },
+ {
+  "id": "al-ikhlas",
+  "number": 112,
+  "latin": "Al-Ikhlas",
+  "level": "Level 1",
+  "audio": "audio/al-ikhlas.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.29,
+   "end": 10.31
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
+    "latin": "Qul huwallāhu aḥad(un).",
+    "start": 11.89,
+    "end": 15.67
+   },
+   {
+    "n": 2,
+    "text": "اَللّٰهُ الصَّمَدُۚ",
+    "latin": "Allāhuṣ-ṣamad(u).",
+    "start": 16.98,
+    "end": 20.3
+   },
+   {
+    "n": 3,
+    "text": "لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ",
+    "latin": "Lam yalid wa lam yūlad.",
+    "start": 21.57,
+    "end": 25.38
+   },
+   {
+    "n": 4,
+    "text": "وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ",
+    "latin": "Wa lam yakul lahū kufuwan aḥad(un).",
+    "start": 26.85,
+    "end": 31.91
+   }
+  ]
+ },
+ {
+  "id": "quraisy",
+  "number": 106,
+  "latin": "Quraisy",
+  "level": "Level 1",
+  "audio": "audio/quraisy.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.79,
+   "end": 10.81
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "لِاِيْلٰفِ قُرَيْشٍۙ",
+    "latin": "Li'īlāfi quraisy(in).",
+    "start": 12.55,
+    "end": 17.17
+   },
+   {
+    "n": 2,
+    "text": "اٖلٰفِهِمْ رِحْلَةَ الشِّتَاۤءِ وَالصَّيْفِۚ",
+    "latin": "´lāfihim riḥlatasy-syitā'i waṣ-ṣaif(i).",
+    "start": 18.77,
+    "end": 26.41
+   },
+   {
+    "n": 3,
+    "text": "فَلْيَعْبُدُوْا رَبَّ هٰذَا الْبَيْتِۙ",
+    "latin": "Falya‘budū rabba hāżal-bait(i).",
+    "start": 28.14,
+    "end": 34.19
+   },
+   {
+    "n": 4,
+    "text": "الَّذِيْٓ اَطْعَمَهُمْ مِّنْ جُوْعٍ ەۙ وَّاٰمَنَهُمْ مِّنْ خَوْفٍ ࣖ",
+    "latin": "Allażī aṭ‘amahum min jū‘(in), wa āmanahum min khauf(in).",
+    "start": 35.88,
+    "end": 46.54
+   }
+  ]
+ },
+ {
+  "id": "an-nasr",
+  "number": 110,
+  "latin": "An-Nasr",
+  "level": "Level 1",
+  "audio": "audio/an-nasr.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.99,
+   "end": 11.01
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اِذَا جَاۤءَ نَصْرُ اللّٰهِ وَالْفَتْحُۙ",
+    "latin": "Iżā jā'a naṣrullāhi wal-fatḥ(u).",
+    "start": 12.73,
+    "end": 18.75
+   },
+   {
+    "n": 2,
+    "text": "وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًاۙ",
+    "latin": "Wa ra'aitan-nāsa yadkhulūna fī dīnillāhi afwājā(n).",
+    "start": 20.31,
+    "end": 29.06
+   },
+   {
+    "n": 3,
+    "text": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُۗ اِنَّهٗ كَانَ تَوَّابًا ࣖ",
+    "latin": "Fasabbiḥ biḥamdi rabbika wastagfirh(u), innahū kāna tawwābā(n).",
+    "start": 30.5,
+    "end": 43.49
+   }
+  ]
+ },
+ {
+  "id": "an-nas",
+  "number": 114,
+  "latin": "An-Nas",
+  "level": "Level 1",
+  "audio": "audio/an-nas.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.09,
+   "end": 9.99
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "قُلْ اَعُوْذُ بِرَبِّ النَّاسِۙ",
+    "latin": "Qul a‘ūżu birabbin-nās(i).",
+    "start": 11.76,
+    "end": 17.38
+   },
+   {
+    "n": 2,
+    "text": "مَلِكِ النَّاسِۙ",
+    "latin": "Malikin-nās(i).",
+    "start": 18.96,
+    "end": 22.91
+   },
+   {
+    "n": 3,
+    "text": "اِلٰهِ النَّاسِۙ",
+    "latin": "Ilāhin-nās(i).",
+    "start": 24.2,
+    "end": 28.39
+   },
+   {
+    "n": 4,
+    "text": "مِنْ شَرِّ الْوَسْوَاسِ ەۙ الْخَنَّاسِۖ",
+    "latin": "Min syarril-waswāsil-khannās(i).",
+    "start": 29.81,
+    "end": 36.51
+   },
+   {
+    "n": 5,
+    "text": "الَّذِيْ يُوَسْوِسُ فِيْ صُدُوْرِ النَّاسِۙ",
+    "latin": "Allażī yuwaswisu fī ṣudūrin-nās(i).",
+    "start": 38.16,
+    "end": 45.23
+   },
+   {
+    "n": 6,
+    "text": "مِنَ الْجِنَّةِ وَالنَّاسِ ࣖ",
+    "latin": "Minal jinnati wan-nās(i).",
+    "start": 46.7,
+    "end": 51.96
+   }
+  ]
+ },
+ {
+  "id": "al-fil",
+  "number": 105,
+  "latin": "Al-Fil",
+  "level": "Level 2",
+  "audio": "audio/al-fil.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.15,
+   "end": 10.17
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحٰبِ الْفِيْلِۗ",
+    "latin": "Alam tara kaifa fa‘ala rabbuka bi'aṣḥābil-fīl(i).",
+    "start": 11.76,
+    "end": 19.56
+   },
+   {
+    "n": 2,
+    "text": "اَلَمْ يَجْعَلْ كَيْدَهُمْ فِيْ تَضْلِيْلٍۙ",
+    "latin": "Alam yaj‘al kaidahum fī taḍlīl(in).",
+    "start": 21.05,
+    "end": 26.98
+   },
+   {
+    "n": 3,
+    "text": "وَّاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَابِيْلَۙ",
+    "latin": "Wa arsala ‘alaihim ṭairan abābīl(a).",
+    "start": 28.65,
+    "end": 34.84
+   },
+   {
+    "n": 4,
+    "text": "تَرْمِيْهِمْ بِحِجَارَةٍ مِّنْ سِجِّيْلٍۙ",
+    "latin": "Tarmīhim biḥijāratim min sijjīl(in).",
+    "start": 36.81,
+    "end": 44.62
+   },
+   {
+    "n": 5,
+    "text": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُوْلٍ ࣖ",
+    "latin": "Fa ja‘alahum ka‘aṣfim ma'kūl(in).",
+    "start": 46.21,
+    "end": 52.49
+   }
+  ]
+ },
+ {
+  "id": "al-lahab",
+  "number": 111,
+  "latin": "Al-Lahab",
+  "level": "Level 2",
+  "audio": "audio/al-lahab.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.68,
+   "end": 10.7
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "تَبَّتْ يَدَآ اَبِيْ لَهَبٍ وَّتَبَّۗ",
+    "latin": "Tabbat yadā abī lahabiw wa tabb(a).",
+    "start": 12.28,
+    "end": 18.77
+   },
+   {
+    "n": 2,
+    "text": "مَآ اَغْنٰى عَنْهُ مَالُهٗ وَمَا كَسَبَۗ",
+    "latin": "Mā agnā ‘anhu māluhū wa mā kasab(a).",
+    "start": 20.24,
+    "end": 26.75
+   },
+   {
+    "n": 3,
+    "text": "سَيَصْلٰى نَارًا ذَاتَ لَهَبٍۙ",
+    "latin": "Sayaṣlā nāran żāta lahab(in).",
+    "start": 28.26,
+    "end": 33.71
+   },
+   {
+    "n": 4,
+    "text": "وَّامْرَاَتُهٗ ۗحَمَّالَةَ الْحَطَبِۚ",
+    "latin": "Wamra'atuh(ū), ḥammālatal-ḥaṭab(i).",
+    "start": 35.08,
+    "end": 40.74
+   },
+   {
+    "n": 5,
+    "text": "فِيْ جِيْدِهَا حَبْلٌ مِّنْ مَّسَدٍ ࣖ",
+    "latin": "Fī jīdihā ḥablum mim masad(in).",
+    "start": 41.98,
+    "end": 47.99
+   }
+  ]
+ },
+ {
+  "id": "al-falaq",
+  "number": 113,
+  "latin": "Al-Falaq",
+  "level": "Level 2",
+  "audio": "audio/al-falaq.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.37,
+   "end": 10.39
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ",
+    "latin": "Qul a‘ūżu birabbil-falaq(i).",
+    "start": 12.01,
+    "end": 16.41
+   },
+   {
+    "n": 2,
+    "text": "مِنْ شَرِّ مَا خَلَقَۙ",
+    "latin": "Min syarri mā khalaq(a).",
+    "start": 17.97,
+    "end": 22.09
+   },
+   {
+    "n": 3,
+    "text": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ",
+    "latin": "Wa min syarri gāsiqin iżā waqab(a).",
+    "start": 23.56,
+    "end": 29.13
+   },
+   {
+    "n": 4,
+    "text": "وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ",
+    "latin": "Wa min syarrin-naffāṡāti fil-‘uqad(i).",
+    "start": 30.48,
+    "end": 37.34
+   },
+   {
+    "n": 5,
+    "text": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ࣖ",
+    "latin": "Wa min syarri ḥāsidin iżā ḥasad(a).",
+    "start": 38.76,
+    "end": 44.39
+   }
+  ]
+ },
+ {
+  "id": "al-ma-un",
+  "number": 107,
+  "latin": "Al-Ma'un",
+  "level": "Level 2",
+  "audio": "audio/al-ma-un.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.28,
+   "end": 10.3
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اَرَءَيْتَ الَّذِيْ يُكَذِّبُ بِالدِّيْنِۗ",
+    "latin": "Ara'aital-lażī yukażżibu bid-dīn(i).",
+    "start": 12.16,
+    "end": 19.35
+   },
+   {
+    "n": 2,
+    "text": "فَذٰلِكَ الَّذِيْ يَدُعُّ الْيَتِيْمَۙ",
+    "latin": "Fa żālikal-lażī yadu‘‘ul-yatīm(a).",
+    "start": 20.47,
+    "end": 26.76
+   },
+   {
+    "n": 3,
+    "text": "وَلَا يَحُضُّ عَلٰى طَعَامِ الْمِسْكِيْنِۗ",
+    "latin": "Wa lā yaḥuḍḍu ‘alā ṭa‘āmil-miskīn(i).",
+    "start": 28.38,
+    "end": 35.45
+   },
+   {
+    "n": 4,
+    "text": "فَوَيْلٌ لِّلْمُصَلِّيْنَۙ",
+    "latin": "Fawailul lil-muṣallīn(a).",
+    "start": 37.27,
+    "end": 43.14
+   },
+   {
+    "n": 5,
+    "text": "الَّذِيْنَ هُمْ عَنْ صَلَاتِهِمْ سَاهُوْنَۙ",
+    "latin": "Allażīna hum ‘an ṣalātihim sāhūn(a).",
+    "start": 44.85,
+    "end": 52.32
+   },
+   {
+    "n": 6,
+    "text": "الَّذِيْنَ هُمْ يُرَاۤءُوْنَۙ",
+    "latin": "Allażīna hum yurā'ūn(a).",
+    "start": 53.81,
+    "end": 60.5
+   },
+   {
+    "n": 7,
+    "text": "وَيَمْنَعُوْنَ الْمَاعُوْنَ ࣖ",
+    "latin": "Wa yamna‘ūnal-mā‘ūn(a).",
+    "start": 62.14,
+    "end": 67.67
+   }
+  ]
+ },
+ {
+  "id": "al-kafirun",
+  "number": 109,
+  "latin": "Al-Kafirun",
+  "level": "Level 2",
+  "audio": "audio/al-kafirun.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 5.42,
+   "end": 11.44
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+    "latin": "Qul yā ayyuhal-kāfirūn(a).",
+    "start": 13.14,
+    "end": 20.84
+   },
+   {
+    "n": 2,
+    "text": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+    "latin": "Lā a‘budu mā ta‘budūn(a).",
+    "start": 22.5,
+    "end": 29.39
+   },
+   {
+    "n": 3,
+    "text": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+    "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+    "start": 30.62,
+    "end": 38.59
+   },
+   {
+    "n": 4,
+    "text": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+    "latin": "Wa lā ana ‘ābidum mā ‘abattum.",
+    "start": 40.02,
+    "end": 46.38
+   },
+   {
+    "n": 5,
+    "text": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+    "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+    "start": 47.72,
+    "end": 55.55
+   },
+   {
+    "n": 6,
+    "text": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ",
+    "latin": "Lakum dīnukum wa liya dīn(i).",
+    "start": 56.85,
+    "end": 62.05
+   }
+  ]
+ },
+ {
+  "id": "al-insyirah",
+  "number": 94,
+  "latin": "Al-Insyirah",
+  "level": "Level 2",
+  "audio": "audio/al-insyirah.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 6.17,
+   "end": 12.19
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اَلَمْ نَشْرَحْ لَكَ صَدْرَكَۙ",
+    "latin": "Alam nasyraḥ laka ṣadrak(a).",
+    "start": 13.79,
+    "end": 17.72
+   },
+   {
+    "n": 2,
+    "text": "وَوَضَعْنَا عَنْكَ وِزْرَكَۙ",
+    "latin": "Wa waḍa‘nā ‘anka wizrak(a).",
+    "start": 19.01,
+    "end": 24
+   },
+   {
+    "n": 3,
+    "text": "الَّذِيْٓ اَنْقَضَ ظَهْرَكَۙ",
+    "latin": "Allażī anqaḍa ẓahrak(a).",
+    "start": 25.33,
+    "end": 30.44
+   },
+   {
+    "n": 4,
+    "text": "وَرَفَعْنَا لَكَ ذِكْرَكَۗ",
+    "latin": "Wa rafa‘nā laka żikrak(a).",
+    "start": 31.81,
+    "end": 35.68
+   },
+   {
+    "n": 5,
+    "text": "فَاِنَّ مَعَ الْعُسْرِ يُسْرًاۙ",
+    "latin": "Fa'inna ma‘al-‘usri yusrā(n).",
+    "start": 36.99,
+    "end": 41.72
+   },
+   {
+    "n": 6,
+    "text": "اِنَّ مَعَ الْعُسْرِ يُسْرًاۗ",
+    "latin": "Inna ma‘al-‘usri yusrā(n).",
+    "start": 43.06,
+    "end": 47.56
+   },
+   {
+    "n": 7,
+    "text": "فَاِذَا فَرَغْتَ فَانْصَبْۙ",
+    "latin": "Fa iżā faragta fanṣab.",
+    "start": 49.01,
+    "end": 53.52
+   },
+   {
+    "n": 8,
+    "text": "وَاِلٰى رَبِّكَ فَارْغَبْ ࣖ",
+    "latin": "Wa ilā rabbika fargab.",
+    "start": 54.7,
+    "end": 58.59
+   }
+  ]
+ },
+ {
+  "id": "at-takatsur",
+  "number": 102,
+  "latin": "At-Takatsur",
+  "level": "Level 2",
+  "audio": "audio/at-takatsur.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 6.4,
+   "end": 12.42
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
+    "latin": "Alhākumut-takāṡur(u).",
+    "start": 14.05,
+    "end": 17.69
+   },
+   {
+    "n": 2,
+    "text": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
+    "latin": "Ḥattā zurtumul-maqābir(a).",
+    "start": 19.17,
+    "end": 23.62
+   },
+   {
+    "n": 3,
+    "text": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
+    "latin": "Kallā saufa ta‘lamūn(a).",
+    "start": 25.08,
+    "end": 29.8
+   },
+   {
+    "n": 4,
+    "text": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ",
+    "latin": "Ṡumma kallā saufa ta‘lamūn(a).",
+    "start": 31.18,
+    "end": 37.55
+   },
+   {
+    "n": 5,
+    "text": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
+    "latin": "Kallā lau ta‘lamūna ‘ilmal-yaqīn(i).",
+    "start": 38.89,
+    "end": 45.48
+   },
+   {
+    "n": 6,
+    "text": "لَتَرَوُنَّ الْجَحِيْمَۙ",
+    "latin": "Latarawunnal-jaḥīm(a).",
+    "start": 47.03,
+    "end": 51.65
+   },
+   {
+    "n": 7,
+    "text": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
+    "latin": "Ṡumma latarawunnahā ‘ainal-yaqīn(i).",
+    "start": 53.11,
+    "end": 60.11
+   },
+   {
+    "n": 8,
+    "text": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ",
+    "latin": "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+    "start": 61.63,
+    "end": 69.94
+   }
+  ]
+ },
+ {
+  "id": "al-qadr",
+  "number": 97,
+  "latin": "Al-Qadr",
+  "level": "Level 2",
+  "audio": "audio/al-qadr.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 4.53,
+   "end": 10.55
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اِنَّآ اَنْزَلْنٰهُ فِيْ لَيْلَةِ الْقَدْرِ",
+    "latin": "Innā anzalnāhu fī lailatil-qadr(i).",
+    "start": 12.17,
+    "end": 19.92
+   },
+   {
+    "n": 2,
+    "text": "وَمَآ اَدْرٰىكَ مَا لَيْلَةُ الْقَدْرِۗ",
+    "latin": "Wa mā adrāka mā lailatul-qadr(i).",
+    "start": 21.41,
+    "end": 27.3
+   },
+   {
+    "n": 3,
+    "text": "لَيْلَةُ الْقَدْرِ ەۙ خَيْرٌ مِّنْ اَلْفِ شَهْرٍۗ",
+    "latin": "Lailatul-qadri khairum min alfi syahr(in).",
+    "start": 28.8,
+    "end": 35.16
+   },
+   {
+    "n": 4,
+    "text": "تَنَزَّلُ الْمَلٰۤىِٕكَةُ وَالرُّوْحُ فِيْهَا بِاِذْنِ رَبِّهِمْۚ مِنْ كُلِّ اَمْرٍۛ",
+    "latin": "Tanazzalul-malā'ikatu war rūḥu fīhā bi'iżni rabbihim min kulli amr(in).",
+    "start": 36.49,
+    "end": 47.38
+   },
+   {
+    "n": 5,
+    "text": "سَلٰمٌ ۛهِيَ حَتّٰى مَطْلَعِ الْفَجْرِ ࣖ",
+    "latin": "Salāmun hiya ḥattā maṭla‘il-fajr(i).",
+    "start": 49.13,
+    "end": 54.53
+   }
+  ]
+ },
+ {
+  "id": "al-humazah",
+  "number": 104,
+  "latin": "Al-Humazah",
+  "level": "Level 3",
+  "audio": "audio/al-humazah.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 5.46,
+   "end": 11.48
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍۙ",
+    "latin": "Wailul likulli humazatil-lumazah(tin).",
+    "start": 13.11,
+    "end": 18.12
+   },
+   {
+    "n": 2,
+    "text": "ۨالَّذِيْ جَمَعَ مَالًا وَّعَدَّدَهٗۙ",
+    "latin": "Allażī jama‘a mālaw wa ‘addadah(ū).",
+    "start": 19.46,
+    "end": 25.58
+   },
+   {
+    "n": 3,
+    "text": "يَحْسَبُ اَنَّ مَالَهٗٓ اَخْلَدَهٗۚ",
+    "latin": "Yaḥsabu anna mālahū akhladah(ū).",
+    "start": 27.29,
+    "end": 33.42
+   },
+   {
+    "n": 4,
+    "text": "كَلَّا لَيُنْۢبَذَنَّ فِى الْحُطَمَةِۖ",
+    "latin": "Kallā layumbażanna fil-ḥuṭamah(ti).",
+    "start": 35.15,
+    "end": 41.36
+   },
+   {
+    "n": 5,
+    "text": "وَمَآ اَدْرٰىكَ مَا الْحُطَمَةُ ۗ",
+    "latin": "Wa mā adrāka mal-ḥuṭamah(tu).",
+    "start": 42.96,
+    "end": 48.16
+   },
+   {
+    "n": 6,
+    "text": "نَارُ اللّٰهِ الْمُوْقَدَةُۙ",
+    "latin": "Nārullāhil-mūqadah(tu).",
+    "start": 49.81,
+    "end": 53.87
+   },
+   {
+    "n": 7,
+    "text": "الَّتِيْ تَطَّلِعُ عَلَى الْاَفْـِٕدَةِۗ",
+    "latin": "Allatī taṭṭali‘u ‘alal-af'idah(ti).",
+    "start": 55.61,
+    "end": 60.92
+   },
+   {
+    "n": 8,
+    "text": "اِنَّهَا عَلَيْهِمْ مُّؤْصَدَةٌۙ",
+    "latin": "Innahā ‘alaihim mu'ṣadah(tun).",
+    "start": 62.52,
+    "end": 68.58
+   },
+   {
+    "n": 9,
+    "text": "فِيْ عَمَدٍ مُّمَدَّدَةٍ ࣖ",
+    "latin": "Fī ‘amadim mumaddadah(tin).",
+    "start": 70.16,
+    "end": 74.53
+   }
+  ]
+ },
+ {
+  "id": "at-tin",
+  "number": 95,
+  "latin": "At-Tin",
+  "level": "Level 3",
+  "audio": "audio/at-tin.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 7.03,
+   "end": 13.05
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "وَالتِّيْنِ وَالزَّيْتُوْنِۙ",
+    "latin": "Wat-tīni waz-zaitūn(i).",
+    "start": 14.72,
+    "end": 19.72
+   },
+   {
+    "n": 2,
+    "text": "وَطُوْرِ سِيْنِيْنَۙ",
+    "latin": "Wa ṭūri sīnīn(a).",
+    "start": 21.05,
+    "end": 25.08
+   },
+   {
+    "n": 3,
+    "text": "وَهٰذَا الْبَلَدِ الْاَمِيْنِۙ",
+    "latin": "Wa hāżal-baladil-amīn(i).",
+    "start": 26.53,
+    "end": 31.71
+   },
+   {
+    "n": 4,
+    "text": "لَقَدْ خَلَقْنَا الْاِنْسَانَ فِيْٓ اَحْسَنِ تَقْوِيْمٍۖ",
+    "latin": "Laqad khalaqnal-insāna fī aḥsani taqwīm(in).",
+    "start": 33.2,
+    "end": 41.35
+   },
+   {
+    "n": 5,
+    "text": "ثُمَّ رَدَدْنٰهُ اَسْفَلَ سٰفِلِيْنَۙ",
+    "latin": "Ṡumma radadnāhu asfala sāfilīn(a).",
+    "start": 42.8,
+    "end": 49.25
+   },
+   {
+    "n": 6,
+    "text": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ فَلَهُمْ اَجْرٌ غَيْرُ مَمْنُوْنٍۗ",
+    "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti falahum ajrun gairu mamnūn(in).",
+    "start": 50.67,
+    "end": 61.02
+   },
+   {
+    "n": 7,
+    "text": "فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّيْنِۗ",
+    "latin": "Famā yukażżibuka ba‘du bid-dīn(i).",
+    "start": 62.38,
+    "end": 68.19
+   },
+   {
+    "n": 8,
+    "text": "اَلَيْسَ اللّٰهُ بِاَحْكَمِ الْحٰكِمِيْنَ ࣖ",
+    "latin": "Alaisallāhu bi'aḥkamil-ḥākimīn(a).",
+    "start": 69.49,
+    "end": 75.58
+   }
+  ]
+ },
+ {
+  "id": "az-zalzalah",
+  "number": 99,
+  "latin": "Az-Zalzalah",
+  "level": "Level 3",
+  "audio": "audio/az-zalzalah.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 5.96,
+   "end": 11.98
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
+    "latin": "Iżā zulzilatil-arḍu zilzālahā.",
+    "start": 13.57,
+    "end": 19.24
+   },
+   {
+    "n": 2,
+    "text": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
+    "latin": "Wa akhrajatil-arḍu aṡqālahā.",
+    "start": 20.7,
+    "end": 25.9
+   },
+   {
+    "n": 3,
+    "text": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
+    "latin": "Wa qālal-insānu mā lahā.",
+    "start": 27.39,
+    "end": 32.99
+   },
+   {
+    "n": 4,
+    "text": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
+    "latin": "Yauma'iżin tuḥaddiṡu akhbārahā.",
+    "start": 34.66,
+    "end": 40.55
+   },
+   {
+    "n": 5,
+    "text": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
+    "latin": "Bi'anna rabbaka auḥā lahā.",
+    "start": 42.11,
+    "end": 47.34
+   },
+   {
+    "n": 6,
+    "text": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
+    "latin": "Yauma'iżiy yaṣdurun-nāsu asytātā(n), liyurau a‘mālahum.",
+    "start": 48.99,
+    "end": 58.23
+   },
+   {
+    "n": 7,
+    "text": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
+    "latin": "Famay ya‘mal miṡqāla żarratin khairay yarah(ū).",
+    "start": 59.84,
+    "end": 67.39
+   },
+   {
+    "n": 8,
+    "text": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ",
+    "latin": "Wa may ya‘mal miṡqāla żarratin syarray yarah(ū).",
+    "start": 68.85,
+    "end": 77.58
+   }
+  ]
+ },
+ {
+  "id": "al-qari-ah",
+  "number": 101,
+  "latin": "Al-Qari'ah",
+  "level": "Level 3",
+  "audio": "audio/al-qari-ah.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 5.93,
+   "end": 11.95
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "اَلْقَارِعَةُۙ",
+    "latin": "Al-qāri‘ah(tu).",
+    "start": 13.62,
+    "end": 16.3
+   },
+   {
+    "n": 2,
+    "text": "مَا الْقَارِعَةُ ۚ",
+    "latin": "Mal-qāri‘ah(tu).",
+    "start": 17.8,
+    "end": 20.49
+   },
+   {
+    "n": 3,
+    "text": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
+    "latin": "Wa mā adrāka mal-qāri‘ah(tu).",
+    "start": 21.72,
+    "end": 27.47
+   },
+   {
+    "n": 4,
+    "text": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
+    "latin": "Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ(i).",
+    "start": 28.98,
+    "end": 36.63
+   },
+   {
+    "n": 5,
+    "text": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
+    "latin": "Wa takūnul-jibālu kal-‘ihnil-manfūsy(i).",
+    "start": 38.1,
+    "end": 45.49
+   },
+   {
+    "n": 6,
+    "text": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ",
+    "latin": "Fa ammā man ṡaqulat mawāzīnuh(ū).",
+    "start": 46.92,
+    "end": 53.34
+   },
+   {
+    "n": 7,
+    "text": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
+    "latin": "Fa huwa fī ‘īsyatir rāḍiyah(tin).",
+    "start": 54.85,
+    "end": 59.19
+   },
+   {
+    "n": 8,
+    "text": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
+    "latin": "Wa ammā man khaffat mawāzīnuh(ū).",
+    "start": 60.8,
+    "end": 67.3
+   },
+   {
+    "n": 9,
+    "text": "فَاُمُّهٗ هَاوِيَةٌ  ۗ",
+    "latin": "Fa ummuhū hāwiyah(tun).",
+    "start": 69.04,
+    "end": 73.92
+   },
+   {
+    "n": 10,
+    "text": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
+    "latin": "Wa mā adrāka mā hiyah.",
+    "start": 75.47,
+    "end": 80.36
+   },
+   {
+    "n": 11,
+    "text": "نَارٌ حَامِيَةٌ ࣖ",
+    "latin": "Nārun ḥāmiyah(tun).",
+    "start": 81.98,
+    "end": 85.04
+   }
+  ]
+ },
+ {
+  "id": "ad-duha",
+  "number": 93,
+  "latin": "Ad-Duha",
+  "level": "Level 3",
+  "audio": "audio/ad-duha.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 5.33,
+   "end": 11.34
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "وَالضُّحٰىۙ",
+    "latin": "Waḍ-ḍuḥā.",
+    "start": 12.99,
+    "end": 15.55
+   },
+   {
+    "n": 2,
+    "text": "وَالَّيْلِ اِذَا سَجٰىۙ",
+    "latin": "Wal-laili iżā sajā.",
+    "start": 16.81,
+    "end": 20.55
+   },
+   {
+    "n": 3,
+    "text": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰىۗ",
+    "latin": "Mā wadda‘aka rabbuka wa mā qalā.",
+    "start": 22.14,
+    "end": 27.28
+   },
+   {
+    "n": 4,
+    "text": "وَلَلْاٰخِرَةُ خَيْرٌ لَّكَ مِنَ الْاُوْلٰىۗ",
+    "latin": "Wa lal-ākhiratu khairul laka minal-ūlā.",
+    "start": 28.52,
+    "end": 34.36
+   },
+   {
+    "n": 5,
+    "text": "وَلَسَوْفَ يُعْطِيْكَ رَبُّكَ فَتَرْضٰىۗ",
+    "latin": "Wa lasaufa yu‘ṭīka rabbuka fa tarḍā.",
+    "start": 35.7,
+    "end": 41.06
+   },
+   {
+    "n": 6,
+    "text": "اَلَمْ يَجِدْكَ يَتِيْمًا فَاٰوٰىۖ",
+    "latin": "Alam yajidka yatīman fa āwā.",
+    "start": 42.32,
+    "end": 48.28
+   },
+   {
+    "n": 7,
+    "text": "وَوَجَدَكَ ضَاۤلًّا فَهَدٰىۖ",
+    "latin": "Wa wajadaka ḍāllan fa hadā.",
+    "start": 49.58,
+    "end": 55.73
+   },
+   {
+    "n": 8,
+    "text": "وَوَجَدَكَ عَاۤىِٕلًا فَاَغْنٰىۗ",
+    "latin": "Wa wajadaka ‘ā'ilan fa agnā.",
+    "start": 57.17,
+    "end": 63.68
+   },
+   {
+    "n": 9,
+    "text": "فَاَمَّا الْيَتِيْمَ فَلَا تَقْهَرْۗ",
+    "latin": "Fa ammal-yatīma falā taqhar.",
+    "start": 65.15,
+    "end": 70.47
+   },
+   {
+    "n": 10,
+    "text": "وَاَمَّا السَّاۤىِٕلَ فَلَا تَنْهَرْ",
+    "latin": "Wa ammas-sā'ila falā tanhar.",
+    "start": 71.8,
+    "end": 78.44
+   },
+   {
+    "n": 11,
+    "text": "وَاَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ࣖ",
+    "latin": "Wa ammā bini‘mati rabbika fa ḥaddiṡ.",
+    "start": 79.81,
+    "end": 85.94
+   }
+  ]
+ },
+ {
+  "id": "al-adiyat",
+  "number": 100,
+  "latin": "Al-'Adiyat",
+  "level": "Level 3",
+  "audio": "audio/al-adiyat.mp3",
+  "opening": {
+   "label": "Basmalah",
+   "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+   "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+   "start": 5.29,
+   "end": 11.31
+  },
+  "ayat": [
+   {
+    "n": 1,
+    "text": "وَالْعٰدِيٰتِ ضَبْحًاۙ",
+    "latin": "Wal-‘ādiyāti ḍabḥā(n).",
+    "start": 13.01,
+    "end": 17.27
+   },
+   {
+    "n": 2,
+    "text": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
+    "latin": "Fal-mūriyāti qadḥā(n).",
+    "start": 18.76,
+    "end": 22.94
+   },
+   {
+    "n": 3,
+    "text": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
+    "latin": "Fal-mugīrāti ṣubḥā(n).",
+    "start": 24.25,
+    "end": 28.6
+   },
+   {
+    "n": 4,
+    "text": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
+    "latin": "Fa'aṡarna bihī naq‘ā(n).",
+    "start": 30.1,
+    "end": 34.4
+   },
+   {
+    "n": 5,
+    "text": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
+    "latin": "Fawasaṭna bihī jam‘ā(n).",
+    "start": 35.89,
+    "end": 40.07
+   },
+   {
+    "n": 6,
+    "text": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
+    "latin": "Innal-insāna lirabbihī lakanūd(un).",
+    "start": 41.69,
+    "end": 49.18
+   },
+   {
+    "n": 7,
+    "text": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
+    "latin": "Wa innahū ‘alā żālika lasyahīd(un).",
+    "start": 50.81,
+    "end": 56.92
+   },
+   {
+    "n": 8,
+    "text": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
+    "latin": "Wa innahū liḥubbil-khairi lasyadīd(un).",
+    "start": 58.54,
+    "end": 64.71
+   },
+   {
+    "n": 9,
+    "text": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ",
+    "latin": "Afalā ya‘lamu iżā bu‘ṡira mā fil-qubūr(i).",
+    "start": 66.35,
+    "end": 73.37
+   },
+   {
+    "n": 10,
+    "text": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
+    "latin": "Wa ḥuṣṣila mā fiṣ-ṣudūr(i).",
+    "start": 75.01,
+    "end": 80
+   },
+   {
+    "n": 11,
+    "text": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ",
+    "latin": "Inna rabbahum bihim yauma'iżil lakhabīr(un).",
+    "start": 81.69,
+    "end": 89
+   }
+  ]
  }
 ]

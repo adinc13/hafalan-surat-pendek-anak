@@ -4,22 +4,12 @@
 // silence detection (must give exactly 1 opening part + N ayat), and a length sanity check.
 import { execFileSync } from 'node:child_process'
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { bestPartition, dtw, features, silences, skeleton } from './align.mjs'
 import { SURAHS } from './surahs.mjs'
 
 const [folder, ...only] = process.argv.slice(2)
 if (!folder) throw new Error('usage: node scripts/build-data.mjs <mp3 folder> [surah numbers...]')
 const OUT = 'src/data/surahs.json'
-
-// Letter skeleton for comparing two spellings of the same ayah: drops harakat and waqf marks,
-// treats the Uthmani small alif and alif wasla as alif, and "اللّٰه" (Kemenag) as "الله".
-const skeleton = (t) =>
-  t.normalize('NFKD')
-    .replace(/\u0670/g, '\u0627')
-    .replace(/\u0671/g, '\u0627')
-    .replace(/[\u0610-\u061A\u064B-\u065F\u06D5-\u06ED\u0640\u08D3-\u08FF]/g, '')
-    .replace(/[^\u0621-\u064A]/g, '')
-    .replace(/اا/g, 'ا')
-    .replace(/للاه/g, 'لله')
 
 // Main text + Latin: Kemenag RI (Mushaf Standar Indonesia) via equran.id.
 // Check: quran.com (Uthmani). Both must have the same letters in every ayah.
@@ -31,30 +21,8 @@ async function fetchText(n) {
   return { text: k.map((a) => a.teksArab.trim()), latin: k.map((a) => a.teksLatin.trim()), bad }
 }
 
-function silences(file) {
-  const r = execFileSync('sh', ['-c', `ffmpeg -hide_banner -i "$0" -af silencedetect=noise=-35dB:d=0.6 -f null - 2>&1`, file], { encoding: 'utf8' })
-  const dur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file], { encoding: 'utf8' }))
-  const starts = [...r.matchAll(/silence_start: ([\d.]+)/g)].map((m) => Number(m[1]))
-  const ends = [...r.matchAll(/silence_end: ([\d.]+)/g)].map((m) => Number(m[1]))
-  // voiced = between silence_end[i] and the next silence_start
-  const voiced = []
-  let cursor = starts[0] > 0.3 ? 0 : null
-  for (let i = 0; i < starts.length; i++) {
-    if (cursor !== null && starts[i] - cursor > 0.3) voiced.push([cursor, starts[i]])
-    cursor = ends[i] ?? null
-  }
-  if (cursor !== null && dur - cursor > 0.3) voiced.push([cursor, dur])
-  // small padding so the first and last sound are never clipped
-  return voiced.map(([s, e]) => ({ start: Math.max(0, +(s - 0.25).toFixed(2)), end: Math.min(dur, +(e + 0.35).toFixed(2)) }))
-}
-
-function pearson(x, y) {
-  const m = (v) => v.reduce((a, b) => a + b, 0) / v.length
-  const mx = m(x), my = m(y)
-  const num = x.reduce((s, xi, i) => s + (xi - mx) * (y[i] - my), 0)
-  const den = Math.sqrt(x.reduce((s, xi) => s + (xi - mx) ** 2, 0) * y.reduce((s, yi) => s + (yi - my) ** 2, 0))
-  return den ? num / den : 1
-}
+// Reference basmalah: Al-Fatihah ayah 1 (4.4–10.41 s), same reciter as every other surah.
+const BASMALAH_REF = features(`${folder}/${SURAHS[0].file}`, 4.4, 10.41)
 
 const existing = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : []
 const result = [...existing]
@@ -67,19 +35,38 @@ for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x
   const problems = []
   if (text.length !== s.ayat) problems.push(`teks ${text.length} ayat, seharusnya ${s.ayat}`)
   if (bad.length) problems.push(`teks beda antar sumber di ayat ${bad.join(', ')}`)
-  // Map of audio parts (1-based): default = part 1 is the opening, then one part per ayah.
-  // A surah can override it in surah-list.json, e.g. Al-Fatihah: no opening, ayah 7 = parts 7+8.
-  const map = s.map ?? { opening: [1], ayat: Array.from({ length: s.ayat }, (_, i) => [i + 2]) }
-  const used = [...(map.opening ?? []), ...map.ayat.flat()]
-  if (map.ayat.length !== s.ayat) problems.push(`peta punya ${map.ayat.length} ayat, seharusnya ${s.ayat}`)
-  if (used.length !== times.length || used.some((p, i) => p !== i + 1))
+  // Map of audio parts (1-based). Default: detect whether part 1 is the basmalah (sounds like
+  // Al-Fatihah ayah 1), then group the rest into ayat by text length (merges a mid-ayah pause).
+  // A surah can override it in surah-list.json (Al-Fatihah: no opening, ayah 7 = parts 7+8).
+  let map = s.map
+  if (!map) {
+    const d1 = dtw(features(src, times[0].start, times[0].end), BASMALAH_REF)
+    const d2 = dtw(features(src, times[1].start, times[1].end), BASMALAH_REF)
+    const opening = d1 < d2 * 0.8 ? [1] : null
+    const rest = times.slice(opening ? 1 : 0)
+    const groups = bestPartition(rest.map((t) => t.end - t.start), text.map((t) => skeleton(t).length))
+    map = groups && { opening, ayat: groups.map((g) => g.map((p) => p + (opening ? 1 : 0))) }
+    if (!map) problems.push(`audio terbagi ${times.length} bagian, kurang dari ${s.ayat} ayat`)
+    else console.log(`  basmalah: ${opening ? 'ya' : 'tidak'} (jarak ${d1.toFixed(2)} vs ${d2.toFixed(2)})`)
+  }
+  const used = map ? [...(map.opening ?? []), ...map.ayat.flat()] : []
+  if (map && map.ayat.length !== s.ayat) problems.push(`peta punya ${map.ayat.length} ayat, seharusnya ${s.ayat}`)
+  if (map && (used.length !== times.length || used.some((p, i) => p !== i + 1)))
     problems.push(`audio terbagi ${times.length} bagian, peta memakai ${used.length}`)
   const join = (ps) => ({ start: times[ps[0] - 1].start, end: times[ps[ps.length - 1] - 1].end })
-  const r = problems.length === 0 && s.ayat >= 3
-    ? pearson(map.ayat.map((ps) => join(ps).end - join(ps).start), text.map((t) => skeleton(t).length))
-    : null
-  if (r !== null && r < 0.6) problems.push(`panjang audio tidak sejalan dengan panjang ayat (r=${r.toFixed(2)})`)
-  console.log(`${s.latin}: ${times.length} bagian, r=${r?.toFixed(2) ?? '-'} ${problems.length ? '❌ ' + problems.join('; ') : '✅'}`)
+  // Each ayah's audio length vs its text length (1 = as expected). Two ayat glued together ≈ 2,
+  // half an ayah ≈ 0.5 — anything outside 0.6–1.6 is reported.
+  let ratios = []
+  if (problems.length === 0) {
+    const dur = map.ayat.map((ps) => join(ps).end - join(ps).start)
+    const len = text.map((t) => skeleton(t).length)
+    const rate = dur.reduce((a, v) => a + v, 0) / len.reduce((a, v) => a + v, 0)
+    ratios = dur.map((d, i) => d / (rate * len[i]))
+    const odd = ratios.map((r, i) => (r < 0.6 || r > 1.6 ? `${i + 1} (${r.toFixed(2)})` : null)).filter(Boolean)
+    if (odd.length) problems.push(`panjang audio janggal di ayat ${odd.join(', ')}`)
+  }
+  const r = ratios.length ? `${Math.min(...ratios).toFixed(2)}–${Math.max(...ratios).toFixed(2)}` : null
+  console.log(`${s.latin}: ${times.length} bagian, rasio ${r ?? '-'} ${problems.length ? '❌ ' + problems.join('; ') : '✅'}`)
   if (problems.length) { failed = true; continue }
   copyFileSync(src, `public/audio/${id}.mp3`)
   const entry = {
