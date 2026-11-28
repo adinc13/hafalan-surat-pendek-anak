@@ -29,7 +29,7 @@ describe('buildQueue', () => {
     expect(buildQueue(fatihah, { kind: 'sambung' }, 2)).toHaveLength(14)
   })
   it('can play an opening part alone when a surah has one', () => {
-    const withOpening = { ...fatihah, opening: { label: 'Basmalah', text: '', start: 1, end: 3 } }
+    const withOpening = { ...fatihah, opening: { label: 'Basmalah', text: '', latin: '', start: 1, end: 3 } }
     expect(buildQueue(withOpening, { kind: 'opening' }, 1)).toEqual([{ start: 1, end: 3, label: 'Basmalah' }])
     expect(buildQueue(withOpening, { kind: 'full' }, 1)[0].start).toBe(1)
   })

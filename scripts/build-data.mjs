@@ -10,22 +10,25 @@ const [folder, ...only] = process.argv.slice(2)
 if (!folder) throw new Error('usage: node scripts/build-data.mjs <mp3 folder> [surah numbers...]')
 const OUT = 'src/data/surahs.json'
 
-const letters = (t) =>
+// Letter skeleton for comparing two spellings of the same ayah: drops harakat and waqf marks,
+// treats the Uthmani small alif and alif wasla as alif, and "اللّٰه" (Kemenag) as "الله".
+const skeleton = (t) =>
   t.normalize('NFKD')
-    .replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, '')
-    .replace(/ٱ/g, 'ا')
-    .replace(/[^ء-ي]/g, '')
+    .replace(/\u0670/g, '\u0627')
+    .replace(/\u0671/g, '\u0627')
+    .replace(/[\u0610-\u061A\u064B-\u065F\u06D5-\u06ED\u0640\u08D3-\u08FF]/g, '')
+    .replace(/[^\u0621-\u064A]/g, '')
+    .replace(/اا/g, 'ا')
+    .replace(/للاه/g, 'لله')
 
+// Main text + Latin: Kemenag RI (Mushaf Standar Indonesia) via equran.id.
+// Check: quran.com (Uthmani). Both must have the same letters in every ayah.
 async function fetchText(n) {
-  const a = await (await fetch(`https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=${n}`)).json()
-  const b = await (await fetch(`https://api.alquran.cloud/v1/surah/${n}/quran-uthmani`)).json()
-  const qa = a.verses.map((v) => v.text_uthmani)
-  let qb = b.data.ayahs.map((v) => v.text)
-  // alquran.cloud prefixes the basmalah to ayah 1 of every surah except 1 and 9
-  const BASMALAH = letters('بسم الله الرحمن الرحيم')
-  if (n !== 1 && letters(qb[0] ?? '').startsWith(BASMALAH)) qb[0] = qb[0].split(/\s+/).slice(4).join(' ')
-  const bad = qa.map((t, i) => (letters(t) === letters(qb[i] ?? '') ? null : i + 1)).filter(Boolean)
-  return { text: qa, bad }
+  const k = (await (await fetch(`https://equran.id/api/v2/surat/${n}`)).json()).data.ayat
+  const q = (await (await fetch(`https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=${n}`)).json()).verses
+  const bad = k.map((a, i) => (skeleton(a.teksArab) === skeleton(q[i]?.text_uthmani ?? '') ? null : i + 1)).filter(Boolean)
+  if (q.length !== k.length) bad.push(`jumlah ayat ${k.length} vs ${q.length}`)
+  return { text: k.map((a) => a.teksArab.trim()), latin: k.map((a) => a.teksLatin.trim()), bad }
 }
 
 function silences(file) {
@@ -59,7 +62,7 @@ let failed = false
 for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x.number)))) {
   const src = `${folder}/${s.file}`
   const id = s.latin.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '')
-  const { text, bad } = await fetchText(s.number)
+  const { text, latin, bad } = await fetchText(s.number)
   const times = silences(src)
   const problems = []
   if (text.length !== s.ayat) problems.push(`teks ${text.length} ayat, seharusnya ${s.ayat}`)
@@ -73,7 +76,7 @@ for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x
     problems.push(`audio terbagi ${times.length} bagian, peta memakai ${used.length}`)
   const join = (ps) => ({ start: times[ps[0] - 1].start, end: times[ps[ps.length - 1] - 1].end })
   const r = problems.length === 0 && s.ayat >= 3
-    ? pearson(map.ayat.map((ps) => join(ps).end - join(ps).start), text.map((t) => letters(t).length))
+    ? pearson(map.ayat.map((ps) => join(ps).end - join(ps).start), text.map((t) => skeleton(t).length))
     : null
   if (r !== null && r < 0.6) problems.push(`panjang audio tidak sejalan dengan panjang ayat (r=${r.toFixed(2)})`)
   console.log(`${s.latin}: ${times.length} bagian, r=${r?.toFixed(2) ?? '-'} ${problems.length ? '❌ ' + problems.join('; ') : '✅'}`)
@@ -81,8 +84,10 @@ for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x
   copyFileSync(src, `public/audio/${id}.mp3`)
   const entry = {
     id, number: s.number, latin: s.latin, level: s.level, audio: `audio/${id}.mp3`,
-    opening: map.opening ? { label: 'Basmalah', text: (await fetchText(1)).text[0], ...join(map.opening) } : null,
-    ayat: text.map((t, i) => ({ n: i + 1, text: t, ...join(map.ayat[i]) })),
+    opening: map.opening
+      ? { label: 'Basmalah', text: (await fetchText(1)).text[0], latin: (await fetchText(1)).latin[0], ...join(map.opening) }
+      : null,
+    ayat: text.map((t, i) => ({ n: i + 1, text: t, latin: latin[i], ...join(map.ayat[i]) })),
   }
   const at = result.findIndex((x) => x.number === s.number)
   if (at >= 0) result[at] = entry; else result.push(entry)

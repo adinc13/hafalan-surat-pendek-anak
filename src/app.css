@@ -70,7 +70,10 @@
 .ayat-num { font-weight: 700; font-size: 16px; color: var(--ungu); }
 .ayat-btns { display: flex; gap: 8px; }
 .arab { font-family: var(--arab); font-size: 30px; line-height: 2.1; margin: 6px 0 0; text-align: right; }
-.arab.hidden { filter: blur(9px); cursor: pointer; user-select: none; }
+.arab.hidden, .latin.hidden { filter: blur(9px); cursor: pointer; user-select: none; }
+.latin { margin: 2px 0 0; font: 500 17px/1.5 system-ui, sans-serif; color: #4A5878; }
+.source { margin: 20px 4px; font-size: 13px; line-height: 1.5; opacity: 0.75; }
+.source a { color: inherit; }
 .end-mark { font-size: 24px; color: var(--ungu); }
 
 .player-bar {

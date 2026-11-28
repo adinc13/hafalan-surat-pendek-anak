@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ayatAt, type Surah } from './lib/queue'
 import type { Player } from './lib/usePlayer'
 
@@ -13,6 +13,7 @@ export function SurahDetail({ surah, player, onBack }: Props) {
   const [revealed, setRevealed] = useState<number[]>([])
   const mine = player.surah?.id === surah.id && player.status !== 'stopped'
   const mode = mine ? player.mode : null
+  const rows = useRef<Record<number, HTMLDivElement | null>>({})
 
   // Which row to highlight: the ayah being heard.
   let current: number | null = null
@@ -20,14 +21,19 @@ export function SurahDetail({ surah, player, onBack }: Props) {
   else if (mine && mode?.kind === 'opening') current = 0
   else if (mine) current = ayatAt(surah, player.time)
 
+  // Keep the ayah being heard in view while playing.
+  useEffect(() => {
+    if (current !== null && player.status === 'playing') rows.current[current]?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  }, [current, player.status])
+
   const isOn = (kind: string, n?: number) => mode?.kind === kind && (n === undefined || (mode.kind === 'ayat' && mode.n === n))
   const toggle = (on: boolean, start: () => void) => (on ? player.stop() : start())
 
-  const row = (n: number, label: string, text: string) => {
+  const row = (n: number, label: string, text: string, latin: string) => {
     const hidden = hideText && !revealed.includes(n)
     const playingThis = isOn(n === 0 ? 'opening' : 'ayat', n === 0 ? undefined : n)
     return (
-      <div key={n} className={`ayat-row ${current === n ? 'now' : ''} ${n === 0 ? 'opening' : ''}`}>
+      <div key={n} ref={(el) => { rows.current[n] = el }} className={`ayat-row ${current === n ? 'now' : ''} ${n === 0 ? 'opening' : ''}`}>
         <div className="ayat-head">
           <span className="ayat-num">{label}</span>
           <div className="ayat-btns">
@@ -59,6 +65,9 @@ export function SurahDetail({ surah, player, onBack }: Props) {
         >
           {text}
           {n > 0 && <span className="end-mark"> ﴿{n.toLocaleString('ar-EG')}﴾</span>}
+        </p>
+        <p className={`latin ${hidden ? 'hidden' : ''}`} onClick={() => hidden && setRevealed((r) => [...r, n])}>
+          {latin}
         </p>
       </div>
     )
@@ -115,9 +124,17 @@ export function SurahDetail({ surah, player, onBack }: Props) {
       </div>
 
       <div className="ayat-list">
-        {surah.opening && row(0, surah.opening.label, surah.opening.text)}
-        {surah.ayat.map((a) => row(a.n, `Ayat ${a.n}`, a.text))}
+        {surah.opening && row(0, surah.opening.label, surah.opening.text, surah.opening.latin)}
+        {surah.ayat.map((a) => row(a.n, `Ayat ${a.n}`, a.text, a.latin))}
       </div>
+
+      <p className="source">
+        Teks Arab &amp; latin: Kemenag RI (Mushaf Standar Indonesia), diambil lewat equran.id dan dicocokkan huruf per huruf
+        dengan quran.com. Cek sendiri:{' '}
+        <a href={`https://quran.kemenag.go.id/quran/per-ayat/surah/${surah.number}`} target="_blank" rel="noreferrer">
+          quran.kemenag.go.id
+        </a>
+      </p>
     </main>
   )
 }
