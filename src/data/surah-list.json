@@ -1,0 +1,149 @@
+[
+ {
+  "number": 1,
+  "latin": "Al-Fatihah",
+  "level": "Prioritas",
+  "ayat": 7,
+  "file": "01 - Al-Fatihah.mp3"
+ },
+ {
+  "number": 108,
+  "latin": "Al-Kautsar",
+  "level": "Level 1",
+  "ayat": 3,
+  "file": "08 - Al-Kautsar.mp3"
+ },
+ {
+  "number": 103,
+  "latin": "Al-'Asr",
+  "level": "Level 1",
+  "ayat": 3,
+  "file": "13 - Al-Asr.mp3"
+ },
+ {
+  "number": 112,
+  "latin": "Al-Ikhlas",
+  "level": "Level 1",
+  "ayat": 4,
+  "file": "04 - Al-Ikhlas.mp3"
+ },
+ {
+  "number": 106,
+  "latin": "Quraisy",
+  "level": "Level 1",
+  "ayat": 4,
+  "file": "10 - Quraisy.mp3"
+ },
+ {
+  "number": 110,
+  "latin": "An-Nasr",
+  "level": "Level 1",
+  "ayat": 3,
+  "file": "06 - An-Nasr.mp3"
+ },
+ {
+  "number": 114,
+  "latin": "An-Nas",
+  "level": "Level 1",
+  "ayat": 6,
+  "file": "02 - An-Nas.mp3"
+ },
+ {
+  "number": 105,
+  "latin": "Al-Fil",
+  "level": "Level 2",
+  "ayat": 5,
+  "file": "11 - Al-Fil.mp3"
+ },
+ {
+  "number": 111,
+  "latin": "Al-Lahab",
+  "level": "Level 2",
+  "ayat": 5,
+  "file": "05 - Al-Lahab.mp3"
+ },
+ {
+  "number": 113,
+  "latin": "Al-Falaq",
+  "level": "Level 2",
+  "ayat": 5,
+  "file": "03 - Al-Falaq.mp3"
+ },
+ {
+  "number": 107,
+  "latin": "Al-Ma'un",
+  "level": "Level 2",
+  "ayat": 7,
+  "file": "09 - Al-Ma'un.mp3"
+ },
+ {
+  "number": 109,
+  "latin": "Al-Kafirun",
+  "level": "Level 2",
+  "ayat": 6,
+  "file": "07 - Al-Kafirun.mp3"
+ },
+ {
+  "number": 94,
+  "latin": "Al-Insyirah",
+  "level": "Level 2",
+  "ayat": 8,
+  "file": "22 - Al-Insyirah.mp3"
+ },
+ {
+  "number": 102,
+  "latin": "At-Takatsur",
+  "level": "Level 2",
+  "ayat": 8,
+  "file": "14 - At-Takatsur.mp3"
+ },
+ {
+  "number": 97,
+  "latin": "Al-Qadr",
+  "level": "Level 2",
+  "ayat": 5,
+  "file": "19 - Al-Qadr.mp3"
+ },
+ {
+  "number": 104,
+  "latin": "Al-Humazah",
+  "level": "Level 3",
+  "ayat": 9,
+  "file": "12 - Al-Humazah.mp3"
+ },
+ {
+  "number": 95,
+  "latin": "At-Tin",
+  "level": "Level 3",
+  "ayat": 8,
+  "file": "21 - At-Tin.mp3"
+ },
+ {
+  "number": 99,
+  "latin": "Az-Zalzalah",
+  "level": "Level 3",
+  "ayat": 8,
+  "file": "17 - Az-Zalzalah.mp3"
+ },
+ {
+  "number": 101,
+  "latin": "Al-Qari'ah",
+  "level": "Level 3",
+  "ayat": 11,
+  "file": "15 - Al-Qariah.mp3"
+ },
+ {
+  "number": 93,
+  "latin": "Ad-Duha",
+  "level": "Level 3",
+  "ayat": 11,
+  "file": "23 - Ad-Duha.mp3"
+ },
+ {
+  "number": 100,
+  "latin": "Al-'Adiyat",
+  "level": "Level 3",
+  "ayat": 11,
+  "file": "16 - Al-Adiyat.mp3"
+ }
+]

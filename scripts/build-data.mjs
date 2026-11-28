@@ -1,0 +1,86 @@
+// Builds src/data/surahs.json + public/audio/*.mp3 from the mp3 folder.
+//   node scripts/build-data.mjs <mp3 folder> [surah numbers...]
+// Per surah: Arabic text from two sources (must agree letter by letter), ayah times from
+// silence detection (must give exactly 1 opening part + N ayat), and a length sanity check.
+import { execFileSync } from 'node:child_process'
+import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { SURAHS } from './surahs.mjs'
+
+const [folder, ...only] = process.argv.slice(2)
+if (!folder) throw new Error('usage: node scripts/build-data.mjs <mp3 folder> [surah numbers...]')
+const OUT = 'src/data/surahs.json'
+const TAAWUDZ = 'أَعُوذُ بِٱللَّهِ مِنَ ٱلشَّيْطَٰنِ ٱلرَّجِيمِ'
+
+const letters = (t) =>
+  t.normalize('NFKD')
+    .replace(/[ؐ-ًؚ-ٰٟۖ-ۭـ]/g, '')
+    .replace(/ٱ/g, 'ا')
+    .replace(/[^ء-ي]/g, '')
+
+async function fetchText(n) {
+  const a = await (await fetch(`https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=${n}`)).json()
+  const b = await (await fetch(`https://api.alquran.cloud/v1/surah/${n}/quran-uthmani`)).json()
+  const qa = a.verses.map((v) => v.text_uthmani)
+  let qb = b.data.ayahs.map((v) => v.text)
+  // alquran.cloud prefixes the basmalah to ayah 1 of every surah except 1 and 9
+  const BASMALAH = letters('بسم الله الرحمن الرحيم')
+  if (n !== 1 && letters(qb[0] ?? '').startsWith(BASMALAH)) qb[0] = qb[0].split(/\s+/).slice(4).join(' ')
+  const bad = qa.map((t, i) => (letters(t) === letters(qb[i] ?? '') ? null : i + 1)).filter(Boolean)
+  return { text: qa, bad }
+}
+
+function silences(file) {
+  const r = execFileSync('sh', ['-c', `ffmpeg -hide_banner -i "$0" -af silencedetect=noise=-35dB:d=0.6 -f null - 2>&1`, file], { encoding: 'utf8' })
+  const dur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file], { encoding: 'utf8' }))
+  const starts = [...r.matchAll(/silence_start: ([\d.]+)/g)].map((m) => Number(m[1]))
+  const ends = [...r.matchAll(/silence_end: ([\d.]+)/g)].map((m) => Number(m[1]))
+  // voiced = between silence_end[i] and the next silence_start
+  const voiced = []
+  let cursor = starts[0] > 0.3 ? 0 : null
+  for (let i = 0; i < starts.length; i++) {
+    if (cursor !== null && starts[i] - cursor > 0.3) voiced.push([cursor, starts[i]])
+    cursor = ends[i] ?? null
+  }
+  if (cursor !== null && dur - cursor > 0.3) voiced.push([cursor, dur])
+  // small padding so the first and last sound are never clipped
+  return voiced.map(([s, e]) => ({ start: Math.max(0, +(s - 0.25).toFixed(2)), end: Math.min(dur, +(e + 0.35).toFixed(2)) }))
+}
+
+function pearson(x, y) {
+  const m = (v) => v.reduce((a, b) => a + b, 0) / v.length
+  const mx = m(x), my = m(y)
+  const num = x.reduce((s, xi, i) => s + (xi - mx) * (y[i] - my), 0)
+  const den = Math.sqrt(x.reduce((s, xi) => s + (xi - mx) ** 2, 0) * y.reduce((s, yi) => s + (yi - my) ** 2, 0))
+  return den ? num / den : 1
+}
+
+const existing = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : []
+const result = [...existing]
+let failed = false
+for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x.number)))) {
+  const src = `${folder}/${s.file}`
+  const id = s.latin.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '')
+  const { text, bad } = await fetchText(s.number)
+  const times = silences(src)
+  const problems = []
+  if (text.length !== s.ayat) problems.push(`teks ${text.length} ayat, seharusnya ${s.ayat}`)
+  if (bad.length) problems.push(`teks beda antar sumber di ayat ${bad.join(', ')}`)
+  if (times.length !== s.ayat + 1) problems.push(`audio terbagi ${times.length} bagian, seharusnya ${s.ayat + 1} (pembuka + ${s.ayat} ayat)`)
+  const r = times.length === s.ayat + 1 && s.ayat >= 3
+    ? pearson(times.slice(1).map((t) => t.end - t.start), text.map((t) => letters(t).length))
+    : null
+  if (r !== null && r < 0.6) problems.push(`panjang audio tidak sejalan dengan panjang ayat (r=${r.toFixed(2)})`)
+  console.log(`${s.latin}: ${times.length} bagian, r=${r?.toFixed(2) ?? '-'} ${problems.length ? '❌ ' + problems.join('; ') : '✅'}`)
+  if (problems.length) { failed = true; continue }
+  copyFileSync(src, `public/audio/${id}.mp3`)
+  const entry = {
+    id, number: s.number, latin: s.latin, level: s.level, audio: `audio/${id}.mp3`,
+    opening: { label: s.number === 1 ? "Ta'awudz" : 'Basmalah', text: s.number === 1 ? TAAWUDZ : (await fetchText(1)).text[0], ...times[0] },
+    ayat: text.map((t, i) => ({ n: i + 1, text: t, ...times[i + 1] })),
+  }
+  const at = result.findIndex((x) => x.number === s.number)
+  if (at >= 0) result[at] = entry; else result.push(entry)
+}
+result.sort((a, b) => SURAHS.findIndex((x) => x.number === a.number) - SURAHS.findIndex((x) => x.number === b.number))
+writeFileSync(OUT, JSON.stringify(result, null, 1) + '\n')
+if (failed) process.exit(1)
