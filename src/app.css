@@ -1,4 +1,5 @@
-.page { max-width: 680px; margin: 0 auto; padding: 20px 16px 112px; }
+/* Full-screen app on phones: keep content clear of the clock/notch area. */
+.page { max-width: 680px; margin: 0 auto; padding: calc(20px + env(safe-area-inset-top)) 16px calc(112px + env(safe-area-inset-bottom)); }
 .meta { font-size: 13px; color: var(--muted); }
 .muted { color: var(--muted); }
 
