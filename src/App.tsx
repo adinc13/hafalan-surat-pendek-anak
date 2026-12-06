@@ -1,4 +1,4 @@
-import { Play } from 'lucide-react'
+import { ListMusic, Play, Square } from 'lucide-react'
 import { useState } from 'react'
 import list from './data/surah-list.json'
 import built from './data/surahs.json'
@@ -15,6 +15,12 @@ const LEVELS = ['Prioritas', 'Level 1', 'Level 2', 'Level 3']
 export default function App() {
   const player = usePlayer()
   const [open, setOpen] = useState<Surah | null>(null)
+  // All built surahs in lembar I3 order, for murajaah.
+  const inOrder = (level?: string) =>
+    list.filter((s) => !level || s.level === level).flatMap((s) => SURAHS.filter((x) => x.number === s.number))
+  const murajaah = (name: string) => player.mode?.kind === 'murajaah' && player.mode.name === name && player.status !== 'stopped'
+  const toggleMurajaah = (name: string, level?: string) =>
+    murajaah(name) ? player.stop() : player.playAll(inOrder(level), name, false)
 
   if (open) return (
     <>
@@ -30,9 +36,24 @@ export default function App() {
           <p className="eyebrow">Juz 30</p>
           <h1>Hafalan Surat Pendek</h1>
         </header>
+        <button className={`btn primary murajaah ${murajaah('Semua surat') ? 'on' : ''}`} onClick={() => toggleMurajaah('Semua surat')}>
+          {murajaah('Semua surat') ? <Square size={16} fill="currentColor" /> : <ListMusic size={19} />}
+          {murajaah('Semua surat') ? 'Berhenti murajaah' : 'Murajaah semua surat'}
+          <span className="hint light">{SURAHS.length} surat berurutan</span>
+        </button>
         {LEVELS.map((level) => (
           <section key={level} className="level">
-            <h2>{level}</h2>
+            <div className="level-head">
+              <h2>{level}</h2>
+              <button
+                className={`level-play ${murajaah(level) ? 'on' : ''}`}
+                aria-label={murajaah(level) ? `Berhenti murajaah ${level}` : `Murajaah ${level}`}
+                onClick={() => toggleMurajaah(level, level)}
+              >
+                {murajaah(level) ? <Square size={13} fill="currentColor" /> : <Play size={13} fill="currentColor" />}
+                {murajaah(level) ? 'Berhenti' : 'Murajaah'}
+              </button>
+            </div>
             <div className="surah-list">
               {list.filter((s) => s.level === level).map((s) => {
                 const surah = SURAHS.find((x) => x.number === s.number)

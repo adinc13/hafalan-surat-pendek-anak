@@ -7,7 +7,8 @@
 .home-head { padding: 8px 4px 4px; }
 .eyebrow { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
 .home-head h1 { margin: 2px 0 0; font-size: 28px; font-weight: 700; letter-spacing: -0.01em; }
-.level h2 { margin: 24px 4px 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.level-head { display: flex; align-items: center; justify-content: space-between; margin: 24px 4px 8px; }
+.level-head h2 { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 .surah-list { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .surah-row { display: flex; align-items: center; gap: 8px; padding-right: 12px; }
 .surah-row + .surah-row { border-top: 1px solid var(--line); }
@@ -126,3 +127,14 @@
   .main-actions { grid-template-columns: 1fr 1fr; }
   .segmented button { min-width: 40px; }
 }
+
+/* murajaah */
+.btn.murajaah { width: 100%; margin-top: 14px; justify-content: flex-start; }
+.btn .hint.light { color: rgb(255 255 255 / 75%); }
+.level-play {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 36px; padding: 0 12px;
+  border-radius: 999px; border: 1px solid var(--line); background: var(--card);
+  font-size: 13px; font-weight: 700; color: var(--green-dark);
+}
+.level-play.on { background: var(--green); border-color: var(--green); color: #fff; }

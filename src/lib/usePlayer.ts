@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { buildQueue, type Mode, type QueueItem, type Surah } from './queue'
+import { buildPlaylist, buildQueue, type Mode, type QueueItem, type Surah } from './queue'
 
 export type Status = 'stopped' | 'playing' | 'paused' | 'turn'
 
@@ -108,6 +108,9 @@ export function usePlayer() {
     const gen = ++rt.current.gen
     rt.current.finished = false
     stopLoop()
+    // Murajaah: the next item may belong to another surah — switch the mp3 first.
+    if (q.surah && !audio.src.endsWith(q.surah.audio)) load(q.surah)
+    if (q.surah) setSurah(q.surah)
     setItem(q)
     setTime(q.start)
     setStatus('playing')
@@ -154,6 +157,19 @@ export function usePlayer() {
     setMode(m)
     rt.current.short = short
     rt.current.queue = buildQueue(s, m, repeat, { byAyah: rt.current.turn, short })
+    rt.current.index = 0
+    rt.current.startedAt = Date.now()
+    setLoop(loopIt)
+    start(true)
+  }
+
+  /** Murajaah: play several surahs in order, starting from a tap. */
+  function playAll(list: Surah[], name: string, loopIt: boolean) {
+    load(list[0])
+    audio.playbackRate = rate
+    setMode({ kind: 'murajaah', name })
+    rt.current.short = short
+    rt.current.queue = buildPlaylist(list, short)
     rt.current.index = 0
     rt.current.startedAt = Date.now()
     setLoop(loopIt)
@@ -252,7 +268,7 @@ export function usePlayer() {
     }
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
-  return { surah, mode, item, status, time, loop, rate, turn, short, load, play, pause, resume, stop, justStarted, setLoop, setRate, setTurn, setShort }
+  return { surah, mode, item, status, time, loop, rate, turn, short, load, play, playAll, pause, resume, stop, justStarted, setLoop, setRate, setTurn, setShort }
 }
 
 export type Player = ReturnType<typeof usePlayer>

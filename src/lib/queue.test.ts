@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import surahs from '../data/surahs.json'
-import { ayatAt, buildQueue, type Surah } from './queue'
+import { ayatAt, buildPlaylist, buildQueue, type Surah } from './queue'
 
 const fatihah = surahs[0] as Surah
 
@@ -71,5 +71,19 @@ describe('ayatAt', () => {
     expect(ayatAt(fatihah, 52)).toBe(7) // first half of ayah 7
     expect(ayatAt(fatihah, 60)).toBe(7) // second half
     expect(ayatAt(fatihah, 1)).toBeNull()
+  })
+})
+
+describe('buildPlaylist (murajaah)', () => {
+  const all = surahs as Surah[]
+  it('plays the surahs in the given order, whole surah per item when gaps are as recorded', () => {
+    const q = buildPlaylist(all.slice(0, 3), false)
+    expect(q.map((x) => x.surah?.latin)).toEqual(['Al-Fatihah', 'Al-Kautsar', "Al-'Asr"])
+    expect(q[1]).toMatchObject({ start: all[1].ayat[0].start, end: all[1].ayat[2].end, label: 'Semua' })
+  })
+  it('plays ayah by ayah with short gaps', () => {
+    const q = buildPlaylist(all.slice(0, 2), true)
+    expect(q).toHaveLength(7 + 3)
+    expect(q[7]).toMatchObject({ label: 'Ayat 1', surah: { latin: 'Al-Kautsar' } })
   })
 })
