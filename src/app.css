@@ -72,7 +72,7 @@
 .setting-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 2px 2px; border-top: 1px solid var(--line); margin-top: 4px; padding-top: 14px; }
 .setting-label { font-size: 14px; font-weight: 700; }
 .segmented { display: inline-flex; padding: 3px; border-radius: 12px; background: #F2ECDF; }
-.segmented button { min-width: 44px; height: 36px; border-radius: 9px; font-size: 14px; font-weight: 700; color: var(--muted); }
+.segmented button { min-width: 44px; padding: 0 10px; height: 36px; border-radius: 9px; font-size: 14px; font-weight: 700; color: var(--muted); }
 .segmented button.on { background: var(--card); color: var(--green-dark); box-shadow: 0 1px 3px rgb(29 42 38 / 15%); }
 
 .switch-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 8px 2px; text-align: left; min-height: 52px; }
@@ -138,3 +138,11 @@
   font-size: 13px; font-weight: 700; color: var(--green-dark);
 }
 .level-play.on { background: var(--green); border-color: var(--green); color: #fff; }
+
+/* order switch + level tag */
+.order-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
+.level-tag {
+  margin-left: 8px; padding: 1px 7px; vertical-align: 2px;
+  border-radius: 999px; background: var(--gold-soft); color: #8A6A22;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.02em;
+}
