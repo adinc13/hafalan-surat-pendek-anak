@@ -16,7 +16,7 @@ const LATIN_FIXES = {
   '106:2': ['´lāfihim', 'Īlāfihim'], // U+00B4 instead of Ī
 }
 
-// Main text + Latin: Kemenag RI (Mushaf Standar Indonesia) via equran.id.
+// Main text + Latin + Indonesian translation: Kemenag RI (Mushaf Standar Indonesia) via equran.id.
 // Check: quran.com (Uthmani). Both must have the same letters in every ayah.
 async function fetchText(n) {
   const k = (await (await fetch(`https://equran.id/api/v2/surat/${n}`)).json()).data.ayat
@@ -42,7 +42,7 @@ async function fetchText(n) {
     const odd = t.replace(/[A-Za-zāīūĀĪŪḥḤṣṢḍḌṭṬẓẒżŻṡṠ‘’'\-,.;:!?() ]/g, '')
     if (odd) bad.push(`${i + 1} (latin: karakter aneh «${odd}»)`)
   })
-  return { text: k.map((a) => a.teksArab.trim()), latin, bad }
+  return { text: k.map((a) => a.teksArab.trim()), latin, translation: k.map((a) => a.teksIndonesia.trim()), bad }
 }
 
 // Reference basmalah: Al-Fatihah ayah 1 (4.4–10.41 s), same reciter as every other surah.
@@ -54,7 +54,7 @@ let failed = false
 for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x.number)))) {
   const src = `${folder}/${s.file}`
   const id = s.latin.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '')
-  const { text, latin, bad } = await fetchText(s.number)
+  const { text, latin, translation, bad } = await fetchText(s.number)
   const times = silences(src)
   const problems = []
   if (text.length !== s.ayat) problems.push(`teks ${text.length} ayat, seharusnya ${s.ayat}`)
@@ -98,7 +98,7 @@ for (const s of SURAHS.filter((x) => only.length === 0 || only.includes(String(x
     // The basmalah part is detected (so ayah 1 starts after it) but not offered: it belongs only
     // to Al-Fatihah, where it is ayah 1. Parent's choice.
     opening: null,
-    ayat: text.map((t, i) => ({ n: i + 1, text: t, latin: latin[i], ...join(map.ayat[i]) })),
+    ayat: text.map((t, i) => ({ n: i + 1, text: t, latin: latin[i], translation: translation[i], ...join(map.ayat[i]) })),
   }
   const at = result.findIndex((x) => x.number === s.number)
   if (at >= 0) result[at] = entry; else result.push(entry)

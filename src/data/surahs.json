@@ -11,6 +11,7 @@
     "n": 1,
     "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
     "latin": "Bismillāhir-raḥmānir-raḥīm(i).",
+    "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang.",
     "start": 4.4,
     "end": 10.41
    },
@@ -18,6 +19,7 @@
     "n": 2,
     "text": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَۙ",
     "latin": "Al-ḥamdu lillāhi rabbil-‘ālamīn(a).",
+    "translation": "Segala puji bagi Allah, Tuhan semesta alam",
     "start": 12.01,
     "end": 18.78
    },
@@ -25,6 +27,7 @@
     "n": 3,
     "text": "الرَّحْمٰنِ الرَّحِيْمِۙ",
     "latin": "Ar-raḥmānir-raḥīm(i).",
+    "translation": "Yang Maha Pengasih lagi Maha Penyayang,",
     "start": 20.3,
     "end": 25.41
    },
@@ -32,6 +35,7 @@
     "n": 4,
     "text": "مٰلِكِ يَوْمِ الدِّيْنِۗ",
     "latin": "Māliki yaumid-dīn(i).",
+    "translation": "Pemilik hari Pembalasan.",
     "start": 27.13,
     "end": 32.27
    },
@@ -39,6 +43,7 @@
     "n": 5,
     "text": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُۗ",
     "latin": "Iyyāka na‘budu wa iyyāka nasta‘īn(u),",
+    "translation": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan.",
     "start": 33.89,
     "end": 40.7
    },
@@ -46,6 +51,7 @@
     "n": 6,
     "text": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَۙ",
     "latin": "Ihdinaṣ-ṣirāṭal-mustaqīm(a).",
+    "translation": "Bimbinglah kami ke jalan yang lurus,",
     "start": 42.28,
     "end": 48.15
    },
@@ -53,6 +59,7 @@
     "n": 7,
     "text": "صِرَاطَ الَّذِيْنَ اَنْعَمْتَ عَلَيْهِمْ ەۙ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّاۤلِّيْنَ ࣖ",
     "latin": "Ṣirāṭal-lażīna an‘amta ‘alaihim, gairil-magḍūbi ‘alaihim wa laḍ-ḍāllīn(a).",
+    "translation": "(yaitu) jalan orang-orang yang telah Engkau beri nikmat, bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) orang-orang yang sesat.",
     "start": 49.48,
     "end": 67.94
    }
@@ -70,6 +77,7 @@
     "n": 1,
     "text": "اِنَّآ اَعْطَيْنٰكَ الْكَوْثَرَۗ",
     "latin": "Innā a‘ṭainākal-kauṡar(a).",
+    "translation": "Sesungguhnya Kami telah memberimu (Nabi Muhammad) nikmat yang banyak.",
     "start": 12.58,
     "end": 18.86
    },
@@ -77,6 +85,7 @@
     "n": 2,
     "text": "فَصَلِّ لِرَبِّكَ وَانْحَرْۗ",
     "latin": "Faṣalli lirabbika wanḥar.",
+    "translation": "Maka, laksanakanlah salat karena Tuhanmu dan berkurbanlah!",
     "start": 20.19,
     "end": 24.35
    },
@@ -84,6 +93,7 @@
     "n": 3,
     "text": "اِنَّ شَانِئَكَ هُوَ الْاَبْتَرُ ࣖ",
     "latin": "Inna syāni'aka huwal-abtar(u).",
+    "translation": "Sesungguhnya orang yang membencimu, dialah yang terputus (dari rahmat Allah).",
     "start": 25.88,
     "end": 30.67
    }
@@ -101,6 +111,7 @@
     "n": 1,
     "text": "وَالْعَصْرِۙ",
     "latin": "Wal-‘aṣr(i).",
+    "translation": "Demi masa,",
     "start": 12.54,
     "end": 14.62
    },
@@ -108,6 +119,7 @@
     "n": 2,
     "text": "اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ",
     "latin": "Innal-insāna lafī khusr(in).",
+    "translation": "sesungguhnya manusia benar-benar berada dalam kerugian,",
     "start": 15.94,
     "end": 21.04
    },
@@ -115,6 +127,7 @@
     "n": 3,
     "text": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ",
     "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣau bil-ḥaqq(i), wa tawāṣau biṣ-ṣabr(i).",
+    "translation": "kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.",
     "start": 22.74,
     "end": 34.1
    }
@@ -132,6 +145,7 @@
     "n": 1,
     "text": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ",
     "latin": "Qul huwallāhu aḥad(un).",
+    "translation": "Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa.",
     "start": 11.89,
     "end": 15.67
    },
@@ -139,6 +153,7 @@
     "n": 2,
     "text": "اَللّٰهُ الصَّمَدُۚ",
     "latin": "Allāhuṣ-ṣamad(u).",
+    "translation": "Allah tempat meminta segala sesuatu.",
     "start": 16.98,
     "end": 20.3
    },
@@ -146,6 +161,7 @@
     "n": 3,
     "text": "لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ",
     "latin": "Lam yalid wa lam yūlad.",
+    "translation": "Dia tidak beranak dan tidak pula diperanakkan",
     "start": 21.57,
     "end": 25.38
    },
@@ -153,6 +169,7 @@
     "n": 4,
     "text": "وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ",
     "latin": "Wa lam yakul lahū kufuwan aḥad(un).",
+    "translation": "serta tidak ada sesuatu pun yang setara dengan-Nya.”",
     "start": 26.85,
     "end": 31.91
    }
@@ -170,6 +187,7 @@
     "n": 1,
     "text": "لِاِيْلٰفِ قُرَيْشٍۙ",
     "latin": "Li'īlāfi quraisy(in).",
+    "translation": "Disebabkan oleh kebiasaan orang-orang Quraisy,",
     "start": 12.55,
     "end": 17.17
    },
@@ -177,6 +195,7 @@
     "n": 2,
     "text": "اٖلٰفِهِمْ رِحْلَةَ الشِّتَاۤءِ وَالصَّيْفِۚ",
     "latin": "Īlāfihim riḥlatasy-syitā'i waṣ-ṣaif(i).",
+    "translation": "(yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas (sehingga mendapatkan banyak keuntungan),",
     "start": 18.77,
     "end": 26.41
    },
@@ -184,6 +203,7 @@
     "n": 3,
     "text": "فَلْيَعْبُدُوْا رَبَّ هٰذَا الْبَيْتِۙ",
     "latin": "Falya‘budū rabba hāżal-bait(i).",
+    "translation": "maka hendaklah mereka menyembah Tuhan (pemilik) rumah ini (Ka‘bah)",
     "start": 28.14,
     "end": 34.19
    },
@@ -191,6 +211,7 @@
     "n": 4,
     "text": "الَّذِيْٓ اَطْعَمَهُمْ مِّنْ جُوْعٍ ەۙ وَّاٰمَنَهُمْ مِّنْ خَوْفٍ ࣖ",
     "latin": "Allażī aṭ‘amahum min jū‘(in), wa āmanahum min khauf(in).",
+    "translation": "yang telah memberi mereka makanan untuk menghilangkan lapar dan mengamankan mereka dari rasa takut.",
     "start": 35.88,
     "end": 46.54
    }
@@ -208,6 +229,7 @@
     "n": 1,
     "text": "اِذَا جَاۤءَ نَصْرُ اللّٰهِ وَالْفَتْحُۙ",
     "latin": "Iżā jā'a naṣrullāhi wal-fatḥ(u).",
+    "translation": "Apabila telah datang pertolongan Allah dan kemenangan",
     "start": 12.73,
     "end": 18.75
    },
@@ -215,6 +237,7 @@
     "n": 2,
     "text": "وَرَاَيْتَ النَّاسَ يَدْخُلُوْنَ فِيْ دِيْنِ اللّٰهِ اَفْوَاجًاۙ",
     "latin": "Wa ra'aitan-nāsa yadkhulūna fī dīnillāhi afwājā(n).",
+    "translation": "dan engkau melihat manusia berbondong-bondong masuk agama Allah,",
     "start": 20.31,
     "end": 29.06
    },
@@ -222,6 +245,7 @@
     "n": 3,
     "text": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُۗ اِنَّهٗ كَانَ تَوَّابًا ࣖ",
     "latin": "Fasabbiḥ biḥamdi rabbika wastagfirh(u), innahū kāna tawwābā(n).",
+    "translation": "bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya. Sesungguhnya Dia Maha Penerima tobat.",
     "start": 30.5,
     "end": 43.49
    }
@@ -239,6 +263,7 @@
     "n": 1,
     "text": "قُلْ اَعُوْذُ بِرَبِّ النَّاسِۙ",
     "latin": "Qul a‘ūżu birabbin-nās(i).",
+    "translation": "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan manusia,",
     "start": 11.76,
     "end": 17.38
    },
@@ -246,6 +271,7 @@
     "n": 2,
     "text": "مَلِكِ النَّاسِۙ",
     "latin": "Malikin-nās(i).",
+    "translation": "raja manusia,",
     "start": 18.96,
     "end": 22.91
    },
@@ -253,6 +279,7 @@
     "n": 3,
     "text": "اِلٰهِ النَّاسِۙ",
     "latin": "Ilāhin-nās(i).",
+    "translation": "sembahan manusia",
     "start": 24.2,
     "end": 28.39
    },
@@ -260,6 +287,7 @@
     "n": 4,
     "text": "مِنْ شَرِّ الْوَسْوَاسِ ەۙ الْخَنَّاسِۖ",
     "latin": "Min syarril-waswāsil-khannās(i).",
+    "translation": "dari kejahatan (setan) pembisik yang bersembunyi",
     "start": 29.81,
     "end": 36.51
    },
@@ -267,6 +295,7 @@
     "n": 5,
     "text": "الَّذِيْ يُوَسْوِسُ فِيْ صُدُوْرِ النَّاسِۙ",
     "latin": "Allażī yuwaswisu fī ṣudūrin-nās(i).",
+    "translation": "yang membisikkan (kejahatan) ke dalam dada manusia,",
     "start": 38.16,
     "end": 45.23
    },
@@ -274,6 +303,7 @@
     "n": 6,
     "text": "مِنَ الْجِنَّةِ وَالنَّاسِ ࣖ",
     "latin": "Minal jinnati wan-nās(i).",
+    "translation": "dari (golongan) jin dan manusia.”",
     "start": 46.7,
     "end": 51.96
    }
@@ -291,6 +321,7 @@
     "n": 1,
     "text": "اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِاَصْحٰبِ الْفِيْلِۗ",
     "latin": "Alam tara kaifa fa‘ala rabbuka bi'aṣḥābil-fīl(i).",
+    "translation": "Tidakkah engkau (Nabi Muhammad) memperhatikan bagaimana Tuhanmu telah bertindak terhadap pasukan bergajah?",
     "start": 11.76,
     "end": 19.56
    },
@@ -298,6 +329,7 @@
     "n": 2,
     "text": "اَلَمْ يَجْعَلْ كَيْدَهُمْ فِيْ تَضْلِيْلٍۙ",
     "latin": "Alam yaj‘al kaidahum fī taḍlīl(in).",
+    "translation": "Bukankah Dia telah menjadikan tipu daya mereka itu sia-sia?",
     "start": 21.05,
     "end": 26.98
    },
@@ -305,6 +337,7 @@
     "n": 3,
     "text": "وَّاَرْسَلَ عَلَيْهِمْ طَيْرًا اَبَابِيْلَۙ",
     "latin": "Wa arsala ‘alaihim ṭairan abābīl(a).",
+    "translation": "Dia mengirimkan kepada mereka burung yang berbondong-bondong",
     "start": 28.65,
     "end": 34.84
    },
@@ -312,6 +345,7 @@
     "n": 4,
     "text": "تَرْمِيْهِمْ بِحِجَارَةٍ مِّنْ سِجِّيْلٍۙ",
     "latin": "Tarmīhim biḥijāratim min sijjīl(in).",
+    "translation": "yang melempari mereka dengan batu dari tanah liat yang dibakar,",
     "start": 36.81,
     "end": 44.62
    },
@@ -319,6 +353,7 @@
     "n": 5,
     "text": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُوْلٍ ࣖ",
     "latin": "Fa ja‘alahum ka‘aṣfim ma'kūl(in).",
+    "translation": "sehingga Dia menjadikan mereka seperti daun-daun yang dimakan (ulat).",
     "start": 46.21,
     "end": 52.49
    }
@@ -336,6 +371,7 @@
     "n": 1,
     "text": "تَبَّتْ يَدَآ اَبِيْ لَهَبٍ وَّتَبَّۗ",
     "latin": "Tabbat yadā abī lahabiw wa tabb(a).",
+    "translation": "Binasalah kedua tangan Abu Lahab dan benar-benar binasa dia.",
     "start": 12.28,
     "end": 18.77
    },
@@ -343,6 +379,7 @@
     "n": 2,
     "text": "مَآ اَغْنٰى عَنْهُ مَالُهٗ وَمَا كَسَبَۗ",
     "latin": "Mā agnā ‘anhu māluhū wa mā kasab(a).",
+    "translation": "Tidaklah berguna baginya hartanya dan apa yang dia usahakan.",
     "start": 20.24,
     "end": 26.75
    },
@@ -350,6 +387,7 @@
     "n": 3,
     "text": "سَيَصْلٰى نَارًا ذَاتَ لَهَبٍۙ",
     "latin": "Sayaṣlā nāran żāta lahab(in).",
+    "translation": "Kelak dia akan memasuki api yang bergejolak (neraka),",
     "start": 28.26,
     "end": 33.71
    },
@@ -357,6 +395,7 @@
     "n": 4,
     "text": "وَّامْرَاَتُهٗ ۗحَمَّالَةَ الْحَطَبِۚ",
     "latin": "Wamra'atuh(ū), ḥammālatal-ḥaṭab(i).",
+    "translation": "(begitu pula) istrinya, pembawa kayu bakar (penyebar fitnah).",
     "start": 35.08,
     "end": 40.74
    },
@@ -364,6 +403,7 @@
     "n": 5,
     "text": "فِيْ جِيْدِهَا حَبْلٌ مِّنْ مَّسَدٍ ࣖ",
     "latin": "Fī jīdihā ḥablum mim masad(in).",
+    "translation": "Di lehernya ada tali dari sabut yang dipintal.",
     "start": 41.98,
     "end": 47.99
    }
@@ -381,6 +421,7 @@
     "n": 1,
     "text": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ",
     "latin": "Qul a‘ūżu birabbil-falaq(i).",
+    "translation": "Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh)",
     "start": 12.01,
     "end": 16.41
    },
@@ -388,6 +429,7 @@
     "n": 2,
     "text": "مِنْ شَرِّ مَا خَلَقَۙ",
     "latin": "Min syarri mā khalaq(a).",
+    "translation": "dari kejahatan (makhluk yang) Dia ciptakan,",
     "start": 17.97,
     "end": 22.09
    },
@@ -395,6 +437,7 @@
     "n": 3,
     "text": "وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ",
     "latin": "Wa min syarri gāsiqin iżā waqab(a).",
+    "translation": "dari kejahatan malam apabila telah gelap gulita,",
     "start": 23.56,
     "end": 29.13
    },
@@ -402,6 +445,7 @@
     "n": 4,
     "text": "وَمِنْ شَرِّ النَّفّٰثٰتِ فِى الْعُقَدِۙ",
     "latin": "Wa min syarrin-naffāṡāti fil-‘uqad(i).",
+    "translation": "dari kejahatan perempuan-perempuan (penyihir) yang meniup pada buhul-buhul (talinya),",
     "start": 30.48,
     "end": 37.34
    },
@@ -409,6 +453,7 @@
     "n": 5,
     "text": "وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ࣖ",
     "latin": "Wa min syarri ḥāsidin iżā ḥasad(a).",
+    "translation": "dan dari kejahatan orang yang dengki apabila dia dengki.”",
     "start": 38.76,
     "end": 44.39
    }
@@ -426,6 +471,7 @@
     "n": 1,
     "text": "اَرَءَيْتَ الَّذِيْ يُكَذِّبُ بِالدِّيْنِۗ",
     "latin": "Ara'aital-lażī yukażżibu bid-dīn(i).",
+    "translation": "Tahukah kamu (orang) yang mendustakan agama?",
     "start": 12.16,
     "end": 19.35
    },
@@ -433,6 +479,7 @@
     "n": 2,
     "text": "فَذٰلِكَ الَّذِيْ يَدُعُّ الْيَتِيْمَۙ",
     "latin": "Fa żālikal-lażī yadu‘‘ul-yatīm(a).",
+    "translation": "Itulah orang yang menghardik anak yatim",
     "start": 20.47,
     "end": 26.76
    },
@@ -440,6 +487,7 @@
     "n": 3,
     "text": "وَلَا يَحُضُّ عَلٰى طَعَامِ الْمِسْكِيْنِۗ",
     "latin": "Wa lā yaḥuḍḍu ‘alā ṭa‘āmil-miskīn(i).",
+    "translation": "dan tidak menganjurkan untuk memberi makan orang miskin.",
     "start": 28.38,
     "end": 35.45
    },
@@ -447,6 +495,7 @@
     "n": 4,
     "text": "فَوَيْلٌ لِّلْمُصَلِّيْنَۙ",
     "latin": "Fawailul lil-muṣallīn(a).",
+    "translation": "Celakalah orang-orang yang melaksanakan salat,",
     "start": 37.27,
     "end": 43.14
    },
@@ -454,6 +503,7 @@
     "n": 5,
     "text": "الَّذِيْنَ هُمْ عَنْ صَلَاتِهِمْ سَاهُوْنَۙ",
     "latin": "Allażīna hum ‘an ṣalātihim sāhūn(a).",
+    "translation": "(yaitu) yang lalai terhadap salatnya,",
     "start": 44.85,
     "end": 52.32
    },
@@ -461,6 +511,7 @@
     "n": 6,
     "text": "الَّذِيْنَ هُمْ يُرَاۤءُوْنَۙ",
     "latin": "Allażīna hum yurā'ūn(a).",
+    "translation": "yang berbuat riya,",
     "start": 53.81,
     "end": 60.5
    },
@@ -468,6 +519,7 @@
     "n": 7,
     "text": "وَيَمْنَعُوْنَ الْمَاعُوْنَ ࣖ",
     "latin": "Wa yamna‘ūnal-mā‘ūn(a).",
+    "translation": "dan enggan (memberi) bantuan.",
     "start": 62.14,
     "end": 67.67
    }
@@ -485,6 +537,7 @@
     "n": 1,
     "text": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
     "latin": "Qul yā ayyuhal-kāfirūn(a).",
+    "translation": "Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,",
     "start": 13.14,
     "end": 20.84
    },
@@ -492,6 +545,7 @@
     "n": 2,
     "text": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
     "latin": "Lā a‘budu mā ta‘budūn(a).",
+    "translation": "aku tidak akan menyembah apa yang kamu sembah.",
     "start": 22.5,
     "end": 29.39
    },
@@ -499,6 +553,7 @@
     "n": 3,
     "text": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
     "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+    "translation": "Kamu juga bukan penyembah apa yang aku sembah.",
     "start": 30.62,
     "end": 38.59
    },
@@ -506,6 +561,7 @@
     "n": 4,
     "text": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
     "latin": "Wa lā ana ‘ābidum mā ‘abattum.",
+    "translation": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah.",
     "start": 40.02,
     "end": 46.38
    },
@@ -513,6 +569,7 @@
     "n": 5,
     "text": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
     "latin": "Wa lā antum ‘ābidūna mā a‘bud(u).",
+    "translation": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah.",
     "start": 47.72,
     "end": 55.55
    },
@@ -520,6 +577,7 @@
     "n": 6,
     "text": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ",
     "latin": "Lakum dīnukum wa liya dīn(i).",
+    "translation": "Untukmu agamamu dan untukku agamaku.”",
     "start": 56.85,
     "end": 62.05
    }
@@ -537,6 +595,7 @@
     "n": 1,
     "text": "اَلَمْ نَشْرَحْ لَكَ صَدْرَكَۙ",
     "latin": "Alam nasyraḥ laka ṣadrak(a).",
+    "translation": "Bukankah Kami telah melapangkan dadamu (Nabi Muhammad),",
     "start": 13.79,
     "end": 17.72
    },
@@ -544,6 +603,7 @@
     "n": 2,
     "text": "وَوَضَعْنَا عَنْكَ وِزْرَكَۙ",
     "latin": "Wa waḍa‘nā ‘anka wizrak(a).",
+    "translation": "meringankan beban (tugas-tugas kenabian) darimu",
     "start": 19.01,
     "end": 24
    },
@@ -551,6 +611,7 @@
     "n": 3,
     "text": "الَّذِيْٓ اَنْقَضَ ظَهْرَكَۙ",
     "latin": "Allażī anqaḍa ẓahrak(a).",
+    "translation": "yang memberatkan punggungmu,",
     "start": 25.33,
     "end": 30.44
    },
@@ -558,6 +619,7 @@
     "n": 4,
     "text": "وَرَفَعْنَا لَكَ ذِكْرَكَۗ",
     "latin": "Wa rafa‘nā laka żikrak(a).",
+    "translation": "dan meninggikan (derajat)-mu (dengan selalu) menyebut-nyebut (nama)-mu?",
     "start": 31.81,
     "end": 35.68
    },
@@ -565,6 +627,7 @@
     "n": 5,
     "text": "فَاِنَّ مَعَ الْعُسْرِ يُسْرًاۙ",
     "latin": "Fa'inna ma‘al-‘usri yusrā(n).",
+    "translation": "Maka, sesungguhnya beserta kesulitan ada kemudahan.",
     "start": 36.99,
     "end": 41.72
    },
@@ -572,6 +635,7 @@
     "n": 6,
     "text": "اِنَّ مَعَ الْعُسْرِ يُسْرًاۗ",
     "latin": "Inna ma‘al-‘usri yusrā(n).",
+    "translation": "Sesungguhnya beserta kesulitan ada kemudahan.",
     "start": 43.06,
     "end": 47.56
    },
@@ -579,6 +643,7 @@
     "n": 7,
     "text": "فَاِذَا فَرَغْتَ فَانْصَبْۙ",
     "latin": "Fa iżā faragta fanṣab.",
+    "translation": "Apabila engkau telah selesai (dengan suatu kebajikan), teruslah bekerja keras (untuk kebajikan yang lain)",
     "start": 49.01,
     "end": 53.52
    },
@@ -586,6 +651,7 @@
     "n": 8,
     "text": "وَاِلٰى رَبِّكَ فَارْغَبْ ࣖ",
     "latin": "Wa ilā rabbika fargab.",
+    "translation": "dan hanya kepada Tuhanmu berharaplah!",
     "start": 54.7,
     "end": 58.59
    }
@@ -603,6 +669,7 @@
     "n": 1,
     "text": "اَلْهٰىكُمُ التَّكَاثُرُۙ",
     "latin": "Alhākumut-takāṡur(u).",
+    "translation": "Berbangga-bangga dalam memperbanyak (dunia) telah melalaikanmu",
     "start": 14.05,
     "end": 17.69
    },
@@ -610,6 +677,7 @@
     "n": 2,
     "text": "حَتّٰى زُرْتُمُ الْمَقَابِرَۗ",
     "latin": "Ḥattā zurtumul-maqābir(a).",
+    "translation": "sampai kamu masuk ke dalam kubur.",
     "start": 19.17,
     "end": 23.62
    },
@@ -617,6 +685,7 @@
     "n": 3,
     "text": "كَلَّا سَوْفَ تَعْلَمُوْنَۙ",
     "latin": "Kallā saufa ta‘lamūn(a).",
+    "translation": "Sekali-kali tidak! Kelak kamu akan mengetahui (akibat perbuatanmu itu).",
     "start": 25.08,
     "end": 29.8
    },
@@ -624,6 +693,7 @@
     "n": 4,
     "text": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُوْنَ",
     "latin": "Ṡumma kallā saufa ta‘lamūn(a).",
+    "translation": "Sekali-kali tidak (jangan melakukan itu)! Kelak kamu akan mengetahui (akibatnya).",
     "start": 31.18,
     "end": 37.55
    },
@@ -631,6 +701,7 @@
     "n": 5,
     "text": "كَلَّا لَوْ تَعْلَمُوْنَ عِلْمَ الْيَقِيْنِۗ",
     "latin": "Kallā lau ta‘lamūna ‘ilmal-yaqīn(i).",
+    "translation": "Sekali-kali tidak (jangan melakukan itu)! Sekiranya kamu mengetahui dengan pasti, (niscaya kamu tidak akan melakukannya).",
     "start": 38.89,
     "end": 45.48
    },
@@ -638,6 +709,7 @@
     "n": 6,
     "text": "لَتَرَوُنَّ الْجَحِيْمَۙ",
     "latin": "Latarawunnal-jaḥīm(a).",
+    "translation": "Pasti kamu benar-benar akan melihat (neraka) Jahim.",
     "start": 47.03,
     "end": 51.65
    },
@@ -645,6 +717,7 @@
     "n": 7,
     "text": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِيْنِۙ",
     "latin": "Ṡumma latarawunnahā ‘ainal-yaqīn(i).",
+    "translation": "Kemudian, kamu pasti benar-benar akan melihatnya dengan ainulyakin.",
     "start": 53.11,
     "end": 60.11
    },
@@ -652,6 +725,7 @@
     "n": 8,
     "text": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَىِٕذٍ عَنِ النَّعِيْمِ ࣖ",
     "latin": "Ṡumma latus'alunna yauma'iżin ‘anin-na‘īm(i).",
+    "translation": "Kemudian, kamu pasti benar-benar akan ditanya pada hari itu tentang kenikmatan (yang megah di dunia itu).",
     "start": 61.63,
     "end": 69.94
    }
@@ -669,6 +743,7 @@
     "n": 1,
     "text": "اِنَّآ اَنْزَلْنٰهُ فِيْ لَيْلَةِ الْقَدْرِ",
     "latin": "Innā anzalnāhu fī lailatil-qadr(i).",
+    "translation": "Sesungguhnya Kami telah menurunkannya (Al-Qur’an) pada Lailatulqadar.",
     "start": 12.17,
     "end": 19.92
    },
@@ -676,6 +751,7 @@
     "n": 2,
     "text": "وَمَآ اَدْرٰىكَ مَا لَيْلَةُ الْقَدْرِۗ",
     "latin": "Wa mā adrāka mā lailatul-qadr(i).",
+    "translation": "Tahukah kamu apakah Lailatulqadar itu?",
     "start": 21.41,
     "end": 27.3
    },
@@ -683,6 +759,7 @@
     "n": 3,
     "text": "لَيْلَةُ الْقَدْرِ ەۙ خَيْرٌ مِّنْ اَلْفِ شَهْرٍۗ",
     "latin": "Lailatul-qadri khairum min alfi syahr(in).",
+    "translation": "Lailatulqadar itu lebih baik daripada seribu bulan.",
     "start": 28.8,
     "end": 35.16
    },
@@ -690,6 +767,7 @@
     "n": 4,
     "text": "تَنَزَّلُ الْمَلٰۤىِٕكَةُ وَالرُّوْحُ فِيْهَا بِاِذْنِ رَبِّهِمْۚ مِنْ كُلِّ اَمْرٍۛ",
     "latin": "Tanazzalul-malā'ikatu war rūḥu fīhā bi'iżni rabbihim min kulli amr(in).",
+    "translation": "Pada malam itu turun para malaikat dan Rūḥ (Jibril) dengan izin Tuhannya untuk mengatur semua urusan.",
     "start": 36.49,
     "end": 47.38
    },
@@ -697,6 +775,7 @@
     "n": 5,
     "text": "سَلٰمٌ ۛهِيَ حَتّٰى مَطْلَعِ الْفَجْرِ ࣖ",
     "latin": "Salāmun hiya ḥattā maṭla‘il-fajr(i).",
+    "translation": "Sejahteralah (malam) itu sampai terbit fajar.",
     "start": 49.13,
     "end": 54.53
    }
@@ -714,6 +793,7 @@
     "n": 1,
     "text": "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍۙ",
     "latin": "Wailul likulli humazatil-lumazah(tin).",
+    "translation": "Celakalah setiap pengumpat lagi pencela",
     "start": 13.11,
     "end": 18.12
    },
@@ -721,6 +801,7 @@
     "n": 2,
     "text": "ۨالَّذِيْ جَمَعَ مَالًا وَّعَدَّدَهٗۙ",
     "latin": "Allażī jama‘a mālaw wa ‘addadah(ū).",
+    "translation": "yang mengumpulkan harta dan menghitung-hitungnya.",
     "start": 19.46,
     "end": 25.58
    },
@@ -728,6 +809,7 @@
     "n": 3,
     "text": "يَحْسَبُ اَنَّ مَالَهٗٓ اَخْلَدَهٗۚ",
     "latin": "Yaḥsabu anna mālahū akhladah(ū).",
+    "translation": "Dia (manusia) mengira bahwa hartanya dapat mengekalkannya.",
     "start": 27.29,
     "end": 33.42
    },
@@ -735,6 +817,7 @@
     "n": 4,
     "text": "كَلَّا لَيُنْۢبَذَنَّ فِى الْحُطَمَةِۖ",
     "latin": "Kallā layumbażanna fil-ḥuṭamah(ti).",
+    "translation": "Sekali-kali tidak! Pasti dia akan dilemparkan ke dalam (neraka) Hutamah.",
     "start": 35.15,
     "end": 41.36
    },
@@ -742,6 +825,7 @@
     "n": 5,
     "text": "وَمَآ اَدْرٰىكَ مَا الْحُطَمَةُ ۗ",
     "latin": "Wa mā adrāka mal-ḥuṭamah(tu).",
+    "translation": "Tahukah kamu apakah (neraka) Hutamah?",
     "start": 42.96,
     "end": 48.16
    },
@@ -749,6 +833,7 @@
     "n": 6,
     "text": "نَارُ اللّٰهِ الْمُوْقَدَةُۙ",
     "latin": "Nārullāhil-mūqadah(tu).",
+    "translation": "(Ia adalah) api (azab) Allah yang dinyalakan",
     "start": 49.81,
     "end": 53.87
    },
@@ -756,6 +841,7 @@
     "n": 7,
     "text": "الَّتِيْ تَطَّلِعُ عَلَى الْاَفْـِٕدَةِۗ",
     "latin": "Allatī taṭṭali‘u ‘alal-af'idah(ti).",
+    "translation": "yang (membakar) naik sampai ke hati.",
     "start": 55.61,
     "end": 60.92
    },
@@ -763,6 +849,7 @@
     "n": 8,
     "text": "اِنَّهَا عَلَيْهِمْ مُّؤْصَدَةٌۙ",
     "latin": "Innahā ‘alaihim mu'ṣadah(tun).",
+    "translation": "Sesungguhnya dia (api itu) tertutup rapat (sebagai hukuman) atas mereka,",
     "start": 62.52,
     "end": 68.58
    },
@@ -770,6 +857,7 @@
     "n": 9,
     "text": "فِيْ عَمَدٍ مُّمَدَّدَةٍ ࣖ",
     "latin": "Fī ‘amadim mumaddadah(tin).",
+    "translation": "(sedangkan mereka) diikat pada tiang-tiang yang panjang.",
     "start": 70.16,
     "end": 74.53
    }
@@ -787,6 +875,7 @@
     "n": 1,
     "text": "وَالتِّيْنِ وَالزَّيْتُوْنِۙ",
     "latin": "Wat-tīni waz-zaitūn(i).",
+    "translation": "Demi (buah) tin dan (buah) zaitun,",
     "start": 14.72,
     "end": 19.72
    },
@@ -794,6 +883,7 @@
     "n": 2,
     "text": "وَطُوْرِ سِيْنِيْنَۙ",
     "latin": "Wa ṭūri sīnīn(a).",
+    "translation": "demi gunung Sinai,",
     "start": 21.05,
     "end": 25.08
    },
@@ -801,6 +891,7 @@
     "n": 3,
     "text": "وَهٰذَا الْبَلَدِ الْاَمِيْنِۙ",
     "latin": "Wa hāżal-baladil-amīn(i).",
+    "translation": "dan demi negeri (Makkah) yang aman ini,",
     "start": 26.53,
     "end": 31.71
    },
@@ -808,6 +899,7 @@
     "n": 4,
     "text": "لَقَدْ خَلَقْنَا الْاِنْسَانَ فِيْٓ اَحْسَنِ تَقْوِيْمٍۖ",
     "latin": "Laqad khalaqnal-insāna fī aḥsani taqwīm(in).",
+    "translation": "sungguh, Kami benar-benar telah menciptakan manusia dalam bentuk yang sebaik-baiknya.",
     "start": 33.2,
     "end": 41.35
    },
@@ -815,6 +907,7 @@
     "n": 5,
     "text": "ثُمَّ رَدَدْنٰهُ اَسْفَلَ سٰفِلِيْنَۙ",
     "latin": "Ṡumma radadnāhu asfala sāfilīn(a).",
+    "translation": "Kemudian, kami kembalikan dia ke tempat yang serendah-rendahnya,",
     "start": 42.8,
     "end": 49.25
    },
@@ -822,6 +915,7 @@
     "n": 6,
     "text": "اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ فَلَهُمْ اَجْرٌ غَيْرُ مَمْنُوْنٍۗ",
     "latin": "Illal-lażīna āmanū wa ‘amiluṣ-ṣāliḥāti falahum ajrun gairu mamnūn(in).",
+    "translation": "kecuali orang-orang yang beriman dan mengerjakan kebajikan. Maka, mereka akan mendapat pahala yang tidak putus-putusnya.",
     "start": 50.67,
     "end": 61.02
    },
@@ -829,6 +923,7 @@
     "n": 7,
     "text": "فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّيْنِۗ",
     "latin": "Famā yukażżibuka ba‘du bid-dīn(i).",
+    "translation": "Maka, apa alasanmu (wahai orang kafir) mendustakan hari Pembalasan setelah (adanya bukti-bukti) itu?",
     "start": 62.38,
     "end": 68.19
    },
@@ -836,6 +931,7 @@
     "n": 8,
     "text": "اَلَيْسَ اللّٰهُ بِاَحْكَمِ الْحٰكِمِيْنَ ࣖ",
     "latin": "Alaisallāhu bi'aḥkamil-ḥākimīn(a).",
+    "translation": "Bukankah Allah hakim yang paling adil?",
     "start": 69.49,
     "end": 75.58
    }
@@ -853,6 +949,7 @@
     "n": 1,
     "text": "اِذَا زُلْزِلَتِ الْاَرْضُ زِلْزَالَهَاۙ",
     "latin": "Iżā zulzilatil-arḍu zilzālahā.",
+    "translation": "Apabila bumi diguncangkan dengan guncangan yang dahsyat,",
     "start": 13.57,
     "end": 19.24
    },
@@ -860,6 +957,7 @@
     "n": 2,
     "text": "وَاَخْرَجَتِ الْاَرْضُ اَثْقَالَهَاۙ",
     "latin": "Wa akhrajatil-arḍu aṡqālahā.",
+    "translation": "bumi mengeluarkan isi perutnya,",
     "start": 20.7,
     "end": 25.9
    },
@@ -867,6 +965,7 @@
     "n": 3,
     "text": "وَقَالَ الْاِنْسَانُ مَا لَهَاۚ",
     "latin": "Wa qālal-insānu mā lahā.",
+    "translation": "dan manusia bertanya, “Apa yang terjadi dengannya (bumi)?”",
     "start": 27.39,
     "end": 32.99
    },
@@ -874,6 +973,7 @@
     "n": 4,
     "text": "يَوْمَىِٕذٍ تُحَدِّثُ اَخْبَارَهَاۙ",
     "latin": "Yauma'iżin tuḥaddiṡu akhbārahā.",
+    "translation": "Pada hari itu (bumi) menyampaikan berita (tentang apa yang diperbuat manusia di atasnya)",
     "start": 34.66,
     "end": 40.55
    },
@@ -881,6 +981,7 @@
     "n": 5,
     "text": "بِاَنَّ رَبَّكَ اَوْحٰى لَهَاۗ",
     "latin": "Bi'anna rabbaka auḥā lahā.",
+    "translation": "karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya.",
     "start": 42.11,
     "end": 47.34
    },
@@ -888,6 +989,7 @@
     "n": 6,
     "text": "يَوْمَىِٕذٍ يَّصْدُرُ النَّاسُ اَشْتَاتًا ەۙ لِّيُرَوْا اَعْمَالَهُمْۗ",
     "latin": "Yauma'iżiy yaṣdurun-nāsu asytātā(n), liyurau a‘mālahum.",
+    "translation": "Pada hari itu manusia keluar (dari kuburnya) dalam keadaan terpencar untuk diperlihatkan kepada mereka (balasan) semua perbuatan mereka.",
     "start": 48.99,
     "end": 58.23
    },
@@ -895,6 +997,7 @@
     "n": 7,
     "text": "فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ",
     "latin": "Famay ya‘mal miṡqāla żarratin khairay yarah(ū).",
+    "translation": "Siapa yang mengerjakan kebaikan seberat zarah, dia akan melihat (balasan)-nya.",
     "start": 59.84,
     "end": 67.39
    },
@@ -902,6 +1005,7 @@
     "n": 8,
     "text": "وَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَّرَهٗ ࣖ",
     "latin": "Wa may ya‘mal miṡqāla żarratin syarray yarah(ū).",
+    "translation": "Siapa yang mengerjakan kejahatan seberat zarah, dia akan melihat (balasan)-nya.",
     "start": 68.85,
     "end": 77.58
    }
@@ -919,6 +1023,7 @@
     "n": 1,
     "text": "اَلْقَارِعَةُۙ",
     "latin": "Al-qāri‘ah(tu).",
+    "translation": "Al-Qāri‘ah (hari Kiamat yang menggetarkan).",
     "start": 13.62,
     "end": 16.3
    },
@@ -926,6 +1031,7 @@
     "n": 2,
     "text": "مَا الْقَارِعَةُ ۚ",
     "latin": "Mal-qāri‘ah(tu).",
+    "translation": "Apakah al-Qāri‘ah itu?",
     "start": 17.8,
     "end": 20.49
    },
@@ -933,6 +1039,7 @@
     "n": 3,
     "text": "وَمَآ اَدْرٰىكَ مَا الْقَارِعَةُ ۗ",
     "latin": "Wa mā adrāka mal-qāri‘ah(tu).",
+    "translation": "Tahukah kamu apakah al-Qāri‘ah itu?",
     "start": 21.72,
     "end": 27.47
    },
@@ -940,6 +1047,7 @@
     "n": 4,
     "text": "يَوْمَ يَكُوْنُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوْثِۙ",
     "latin": "Yauma yakūnun-nāsu kal-farāsyil-mabṡūṡ(i).",
+    "translation": "Pada hari itu manusia seperti laron yang beterbangan",
     "start": 28.98,
     "end": 36.63
    },
@@ -947,6 +1055,7 @@
     "n": 5,
     "text": "وَتَكُوْنُ الْجِبَالُ كَالْعِهْنِ الْمَنْفُوْشِۗ",
     "latin": "Wa takūnul-jibālu kal-‘ihnil-manfūsy(i).",
+    "translation": "dan gunung-gunung seperti bulu yang berhamburan.",
     "start": 38.1,
     "end": 45.49
    },
@@ -954,6 +1063,7 @@
     "n": 6,
     "text": "فَاَمَّا مَنْ ثَقُلَتْ مَوَازِيْنُهٗۙ",
     "latin": "Fa ammā man ṡaqulat mawāzīnuh(ū).",
+    "translation": "Siapa yang berat timbangan (kebaikan)-nya,",
     "start": 46.92,
     "end": 53.34
    },
@@ -961,6 +1071,7 @@
     "n": 7,
     "text": "فَهُوَ فِيْ عِيْشَةٍ رَّاضِيَةٍۗ",
     "latin": "Fa huwa fī ‘īsyatir rāḍiyah(tin).",
+    "translation": "dia berada dalam kehidupan yang menyenangkan.",
     "start": 54.85,
     "end": 59.19
    },
@@ -968,6 +1079,7 @@
     "n": 8,
     "text": "وَاَمَّا مَنْ خَفَّتْ مَوَازِيْنُهٗۙ",
     "latin": "Wa ammā man khaffat mawāzīnuh(ū).",
+    "translation": "Adapun orang yang ringan timbangan (kebaikan)-nya,",
     "start": 60.8,
     "end": 67.3
    },
@@ -975,6 +1087,7 @@
     "n": 9,
     "text": "فَاُمُّهٗ هَاوِيَةٌ  ۗ",
     "latin": "Fa ummuhū hāwiyah(tun).",
+    "translation": "tempat kembalinya adalah (neraka) Hawiyah.",
     "start": 69.04,
     "end": 73.92
    },
@@ -982,6 +1095,7 @@
     "n": 10,
     "text": "وَمَآ اَدْرٰىكَ مَا هِيَهْۗ",
     "latin": "Wa mā adrāka mā hiyah.",
+    "translation": "Tahukah kamu apakah (neraka Hawiyah) itu?",
     "start": 75.47,
     "end": 80.36
    },
@@ -989,6 +1103,7 @@
     "n": 11,
     "text": "نَارٌ حَامِيَةٌ ࣖ",
     "latin": "Nārun ḥāmiyah(tun).",
+    "translation": "(Ia adalah) api yang sangat panas.",
     "start": 81.98,
     "end": 85.04
    }
@@ -1006,6 +1121,7 @@
     "n": 1,
     "text": "وَالضُّحٰىۙ",
     "latin": "Waḍ-ḍuḥā.",
+    "translation": "Demi waktu duha",
     "start": 12.99,
     "end": 15.55
    },
@@ -1013,6 +1129,7 @@
     "n": 2,
     "text": "وَالَّيْلِ اِذَا سَجٰىۙ",
     "latin": "Wal-laili iżā sajā.",
+    "translation": "dan demi waktu malam apabila telah sunyi,",
     "start": 16.81,
     "end": 20.55
    },
@@ -1020,6 +1137,7 @@
     "n": 3,
     "text": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلٰىۗ",
     "latin": "Mā wadda‘aka rabbuka wa mā qalā.",
+    "translation": "Tuhanmu (Nabi Muhammad) tidak meninggalkan dan tidak (pula) membencimu.",
     "start": 22.14,
     "end": 27.28
    },
@@ -1027,6 +1145,7 @@
     "n": 4,
     "text": "وَلَلْاٰخِرَةُ خَيْرٌ لَّكَ مِنَ الْاُوْلٰىۗ",
     "latin": "Wa lal-ākhiratu khairul laka minal-ūlā.",
+    "translation": "Sungguh, akhirat itu lebih baik bagimu daripada yang permulaan (dunia).",
     "start": 28.52,
     "end": 34.36
    },
@@ -1034,6 +1153,7 @@
     "n": 5,
     "text": "وَلَسَوْفَ يُعْطِيْكَ رَبُّكَ فَتَرْضٰىۗ",
     "latin": "Wa lasaufa yu‘ṭīka rabbuka fa tarḍā.",
+    "translation": "Sungguh, kelak (di akhirat nanti) Tuhanmu pasti memberikan karunia-Nya kepadamu sehingga engkau rida.",
     "start": 35.7,
     "end": 41.06
    },
@@ -1041,6 +1161,7 @@
     "n": 6,
     "text": "اَلَمْ يَجِدْكَ يَتِيْمًا فَاٰوٰىۖ",
     "latin": "Alam yajidka yatīman fa āwā.",
+    "translation": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungi(-mu);",
     "start": 42.32,
     "end": 48.28
    },
@@ -1048,6 +1169,7 @@
     "n": 7,
     "text": "وَوَجَدَكَ ضَاۤلًّا فَهَدٰىۖ",
     "latin": "Wa wajadaka ḍāllan fa hadā.",
+    "translation": "mendapatimu sebagai seorang yang tidak tahu (tentang syariat), lalu Dia memberimu petunjuk (wahyu);",
     "start": 49.58,
     "end": 55.73
    },
@@ -1055,6 +1177,7 @@
     "n": 8,
     "text": "وَوَجَدَكَ عَاۤىِٕلًا فَاَغْنٰىۗ",
     "latin": "Wa wajadaka ‘ā'ilan fa agnā.",
+    "translation": "dan mendapatimu sebagai seorang yang fakir, lalu Dia memberimu kecukupan?",
     "start": 57.17,
     "end": 63.68
    },
@@ -1062,6 +1185,7 @@
     "n": 9,
     "text": "فَاَمَّا الْيَتِيْمَ فَلَا تَقْهَرْۗ",
     "latin": "Fa ammal-yatīma falā taqhar.",
+    "translation": "Terhadap anak yatim, janganlah engkau berlaku sewenang-wenang.",
     "start": 65.15,
     "end": 70.47
    },
@@ -1069,6 +1193,7 @@
     "n": 10,
     "text": "وَاَمَّا السَّاۤىِٕلَ فَلَا تَنْهَرْ",
     "latin": "Wa ammas-sā'ila falā tanhar.",
+    "translation": "Terhadap orang yang meminta-minta, janganlah engkau menghardik.",
     "start": 71.8,
     "end": 78.44
    },
@@ -1076,6 +1201,7 @@
     "n": 11,
     "text": "وَاَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ ࣖ",
     "latin": "Wa ammā bini‘mati rabbika fa ḥaddiṡ.",
+    "translation": "Terhadap nikmat Tuhanmu, nyatakanlah (dengan bersyukur).",
     "start": 79.81,
     "end": 85.94
    }
@@ -1093,6 +1219,7 @@
     "n": 1,
     "text": "وَالْعٰدِيٰتِ ضَبْحًاۙ",
     "latin": "Wal-‘ādiyāti ḍabḥā(n).",
+    "translation": "Demi kuda-kuda perang yang berlari kencang terengah-engah,",
     "start": 13.01,
     "end": 17.27
    },
@@ -1100,6 +1227,7 @@
     "n": 2,
     "text": "فَالْمُوْرِيٰتِ قَدْحًاۙ",
     "latin": "Fal-mūriyāti qadḥā(n).",
+    "translation": "yang memercikkan bunga api (dengan entakan kakinya),",
     "start": 18.76,
     "end": 22.94
    },
@@ -1107,6 +1235,7 @@
     "n": 3,
     "text": "فَالْمُغِيْرٰتِ صُبْحًاۙ",
     "latin": "Fal-mugīrāti ṣubḥā(n).",
+    "translation": "yang menyerang (dengan tiba-tiba) pada waktu pagi",
     "start": 24.25,
     "end": 28.6
    },
@@ -1114,6 +1243,7 @@
     "n": 4,
     "text": "فَاَثَرْنَ بِهٖ نَقْعًاۙ",
     "latin": "Fa'aṡarna bihī naq‘ā(n).",
+    "translation": "sehingga menerbangkan debu,",
     "start": 30.1,
     "end": 34.4
    },
@@ -1121,6 +1251,7 @@
     "n": 5,
     "text": "فَوَسَطْنَ بِهٖ جَمْعًاۙ",
     "latin": "Fawasaṭna bihī jam‘ā(n).",
+    "translation": "lalu menyerbu ke tengah-tengah kumpulan musuh,",
     "start": 35.89,
     "end": 40.07
    },
@@ -1128,6 +1259,7 @@
     "n": 6,
     "text": "اِنَّ الْاِنْسَانَ لِرَبِّهٖ لَكَنُوْدٌ ۚ",
     "latin": "Innal-insāna lirabbihī lakanūd(un).",
+    "translation": "sesungguhnya manusia itu sangatlah ingkar kepada Tuhannya.",
     "start": 41.69,
     "end": 49.18
    },
@@ -1135,6 +1267,7 @@
     "n": 7,
     "text": "وَاِنَّهٗ عَلٰى ذٰلِكَ لَشَهِيْدٌۚ",
     "latin": "Wa innahū ‘alā żālika lasyahīd(un).",
+    "translation": "Sesungguhnya dia benar-benar menjadi saksi atas hal itu (keingkarannya).",
     "start": 50.81,
     "end": 56.92
    },
@@ -1142,6 +1275,7 @@
     "n": 8,
     "text": "وَاِنَّهٗ لِحُبِّ الْخَيْرِ لَشَدِيْدٌ ۗ",
     "latin": "Wa innahū liḥubbil-khairi lasyadīd(un).",
+    "translation": "Sesungguhnya cintanya pada harta benar-benar berlebihan.",
     "start": 58.54,
     "end": 64.71
    },
@@ -1149,6 +1283,7 @@
     "n": 9,
     "text": "۞ اَفَلَا يَعْلَمُ اِذَا بُعْثِرَ مَا فِى الْقُبُوْرِۙ",
     "latin": "Afalā ya‘lamu iżā bu‘ṡira mā fil-qubūr(i).",
+    "translation": "Maka, tidakkah dia mengetahui (apa yang akan dialaminya) apabila dikeluarkan apa yang ada di dalam kubur",
     "start": 66.35,
     "end": 73.37
    },
@@ -1156,6 +1291,7 @@
     "n": 10,
     "text": "وَحُصِّلَ مَا فِى الصُّدُوْرِۙ",
     "latin": "Wa ḥuṣṣila mā fiṣ-ṣudūr(i).",
+    "translation": "dan ditampakkan apa yang tersimpan di dalam dada?",
     "start": 75.01,
     "end": 80
    },
@@ -1163,6 +1299,7 @@
     "n": 11,
     "text": "اِنَّ رَبَّهُمْ بِهِمْ يَوْمَىِٕذٍ لَّخَبِيْرٌ ࣖ",
     "latin": "Inna rabbahum bihim yauma'iżil lakhabīr(un).",
+    "translation": "Sesungguhnya Tuhan mereka pada hari itu benar-benar Maha Teliti terhadap (keadaan) mereka.",
     "start": 81.69,
     "end": 89
    }

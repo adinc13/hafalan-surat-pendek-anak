@@ -7,7 +7,7 @@ export type Surah = {
   audio: string
   /** Basmalah before ayah 1 (null for Al-Fatihah, where it is ayah 1). */
   opening: (Part & { label: string; text: string; latin: string }) | null
-  ayat: (Part & { n: number; text: string; latin: string })[]
+  ayat: (Part & { n: number; text: string; latin: string; translation: string })[]
 }
 
 /** What to play: the whole surah, the opening, one ayah, or build-up 1, 1–2, 1–3 … */

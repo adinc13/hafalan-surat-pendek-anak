@@ -41,7 +41,7 @@ export function SurahDetail({ surah, info, player, onBack }: Props) {
   const fullOn = isOn('full') && !player.loop
   const fullLoopOn = isOn('full') && player.loop
 
-  const row = (n: number, text: string, latin: string) => {
+  const row = (n: number, text: string, latin: string, translation: string) => {
     const hidden = hideText && !revealed.includes(n)
     const playing = isOn('ayat', n) && !player.loop
     const looping = isOn('ayat', n) && player.loop
@@ -69,6 +69,7 @@ export function SurahDetail({ surah, info, player, onBack }: Props) {
         </div>
         <p className={`arab ${hidden ? 'hidden' : ''}`} dir="rtl" lang="ar" onClick={reveal}>{text}</p>
         <p className={`latin ${hidden ? 'hidden' : ''}`} onClick={reveal}>{latin}</p>
+        <p className={`translation ${hidden ? 'hidden' : ''}`} onClick={reveal}>{translation}</p>
       </div>
     )
   }
@@ -150,11 +151,11 @@ export function SurahDetail({ surah, info, player, onBack }: Props) {
       </section>
 
       <div className="ayah-list">
-        {surah.ayat.map((a) => row(a.n, a.text, a.latin))}
+        {surah.ayat.map((a) => row(a.n, a.text, a.latin, a.translation))}
       </div>
 
       <p className="source">
-        Teks Arab &amp; latin: Kemenag RI (Mushaf Standar Indonesia), dicocokkan huruf dan harakat dengan quran.com.{' '}
+        Teks Arab, latin &amp; terjemahan: Kemenag RI (Mushaf Standar Indonesia), dicocokkan huruf dan harakat dengan quran.com.{' '}
         <a href={`https://quran.kemenag.go.id/quran/per-ayat/surah/${surah.number}`} target="_blank" rel="noreferrer">
           Cek di quran.kemenag.go.id
         </a>
