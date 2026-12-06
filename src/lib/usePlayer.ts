@@ -21,9 +21,17 @@ export function usePlayer() {
   const [loop, setLoopState] = useState(false)
   const [rate, setRateState] = useState(1)
   const [turn, setTurnState] = useState(false)
+  // Short gaps between ayat (default) or the recording's own ~2 s silences. Remembered on this device.
+  const [short, setShortState] = useState(() => {
+    try {
+      return localStorage.getItem('hafalan:gap') !== 'asli'
+    } catch {
+      return true
+    }
+  })
   // Live values for event handlers and timers (React state would be stale there).
   const rt = useRef({
-    queue: [] as QueueItem[], index: 0, loop: false, turn: false, status: 'stopped' as Status,
+    queue: [] as QueueItem[], index: 0, loop: false, turn: false, short: true, status: 'stopped' as Status,
     gen: 0, timer: 0, raf: 0, finished: false, lastTime: 0, startedAt: 0,
     wake: null as WakeLockSentinel | null,
   })
@@ -73,7 +81,7 @@ export function usePlayer() {
     stopLoop()
     audio.pause()
     const q = rt.current.queue[rt.current.index]
-    if (rt.current.turn && q) {
+    if (rt.current.turn && q?.pause) {
       // Silence about as long as the part, so the child can repeat it.
       setStatus('turn')
       const gen = rt.current.gen
@@ -144,7 +152,8 @@ export function usePlayer() {
     audio.playbackRate = rate
     setSurah(s)
     setMode(m)
-    rt.current.queue = buildQueue(s, m, repeat, rt.current.turn)
+    rt.current.short = short
+    rt.current.queue = buildQueue(s, m, repeat, { byAyah: rt.current.turn, short })
     rt.current.index = 0
     rt.current.startedAt = Date.now()
     setLoop(loopIt)
@@ -195,6 +204,14 @@ export function usePlayer() {
     rt.current.turn = v
     setTurnState(v)
   }
+  function setShort(v: boolean) {
+    setShortState(v)
+    try {
+      localStorage.setItem('hafalan:gap', v ? 'pendek' : 'asli')
+    } catch {
+      // storage blocked: the choice lasts until the app is closed
+    }
+  }
   function setRate(v: number) {
     audio.playbackRate = v
     setRateState(v)
@@ -235,7 +252,7 @@ export function usePlayer() {
     }
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
-  return { surah, mode, item, status, time, loop, rate, turn, load, play, pause, resume, stop, justStarted, setLoop, setRate, setTurn }
+  return { surah, mode, item, status, time, loop, rate, turn, short, load, play, pause, resume, stop, justStarted, setLoop, setRate, setTurn, setShort }
 }
 
 export type Player = ReturnType<typeof usePlayer>

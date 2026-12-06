@@ -120,6 +120,17 @@ export function SurahDetail({ surah, info, player, onBack }: Props) {
             ))}
           </div>
         </div>
+        <div className="setting-row">
+          <span className="setting-label">Jeda antar ayat</span>
+          <div className="segmented" role="radiogroup" aria-label="Jeda antar ayat">
+            <button role="radio" aria-checked={player.short} className={player.short ? 'on' : ''} onClick={() => player.setShort(true)}>
+              Pendek
+            </button>
+            <button role="radio" aria-checked={!player.short} className={!player.short ? 'on' : ''} onClick={() => player.setShort(false)}>
+              Asli 2 dtk
+            </button>
+          </div>
+        </div>
         <button className="switch-row" role="switch" aria-checked={player.turn} onClick={() => player.setTurn(!player.turn)}>
           <Mic size={18} className="switch-icon" />
           <span className="switch-text">
